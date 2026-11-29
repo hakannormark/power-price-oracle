@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-29T13:33:00+01:00",
- "run_id": "20261129T1233Z",
- "degraded": true,
+ "generated_at": "2026-11-29T18:03:19+01:00",
+ "run_id": "20261129T1703Z",
+ "degraded": false,
  "demo": false,
  "unit": "EUR/MWh",
  "resolution": "PT60M",
@@ -12,21 +12,21 @@
   "rate": 11.208,
   "date": "2026-11-27",
   "source": "ECB",
-  "fetched_at": "2026-11-29T13:38:10+01:00",
+  "fetched_at": "2026-11-29T18:08:22+01:00",
   "stale": false
  },
  "title_sv": "Spotprognos",
  "subtitle_sv": "Veckoprognos för Nord Pool SE1–SE4",
- "blurb_sv": "Körningen är degraderad — en datakälla svarade inte. Siffrorna nedan kan vara från en tidigare körning.",
+ "blurb_sv": "Två kärnkraftsblock är ur drift — det stramar åt SE3.",
  "repo_url": "https://github.com/hakannormark/power-price-oracle",
  "zones": [
   {
    "zone": "SE1",
    "name": "Luleå",
    "current": {
-    "ts": "2026-11-29T13:00:00+01:00",
-    "eur_mwh": 40.542,
-    "ore_kwh": 45.439,
+    "ts": "2026-11-29T18:00:00+01:00",
+    "eur_mwh": 33.29,
+    "ore_kwh": 37.311,
     "source": "official"
    },
    "hours": [
@@ -320,23 +320,48 @@
     },
     {
      "ts": "2026-12-01T00:00:00+01:00",
-     "eur_mwh": 37.026,
-     "ore_kwh": 41.499,
+     "eur_mwh": 39.524,
+     "ore_kwh": 44.298,
      "source": "forecast"
     },
     {
      "ts": "2026-12-01T01:00:00+01:00",
-     "eur_mwh": 37.45,
-     "ore_kwh": 41.974,
+     "eur_mwh": 40.247,
+     "ore_kwh": 45.109,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T02:00:00+01:00",
+     "eur_mwh": 36.559,
+     "ore_kwh": 40.975,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T03:00:00+01:00",
+     "eur_mwh": 33.732,
+     "ore_kwh": 37.807,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T04:00:00+01:00",
+     "eur_mwh": 35.489,
+     "ore_kwh": 39.776,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T05:00:00+01:00",
+     "eur_mwh": 40.928,
+     "ore_kwh": 45.872,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T06:00:00+01:00",
+     "eur_mwh": 40.056,
+     "ore_kwh": 44.895,
      "source": "forecast"
     }
    ],
    "spark": [
-    42.915,
-    41.782,
-    40.297,
-    35.845,
-    33.29,
     33.898,
     32.435,
     32.928,
@@ -355,7 +380,12 @@
     88.87,
     85.68,
     108.93,
-    109.8
+    109.8,
+    120.387,
+    133.662,
+    115.8,
+    89.695,
+    82.28
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -365,9 +395,9 @@
    "zone": "SE2",
    "name": "Sundsvall",
    "current": {
-    "ts": "2026-11-29T13:00:00+01:00",
-    "eur_mwh": 39.49,
-    "ore_kwh": 44.26,
+    "ts": "2026-11-29T18:00:00+01:00",
+    "eur_mwh": 31.398,
+    "ore_kwh": 35.191,
     "source": "official"
    },
    "hours": [
@@ -661,23 +691,48 @@
     },
     {
      "ts": "2026-12-01T00:00:00+01:00",
-     "eur_mwh": 36.217,
-     "ore_kwh": 40.592,
+     "eur_mwh": 35.739,
+     "ore_kwh": 40.056,
      "source": "forecast"
     },
     {
      "ts": "2026-12-01T01:00:00+01:00",
-     "eur_mwh": 35.083,
-     "ore_kwh": 39.321,
+     "eur_mwh": 34.139,
+     "ore_kwh": 38.263,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T02:00:00+01:00",
+     "eur_mwh": 29.037,
+     "ore_kwh": 32.545,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T03:00:00+01:00",
+     "eur_mwh": 29.205,
+     "ore_kwh": 32.733,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T04:00:00+01:00",
+     "eur_mwh": 27.632,
+     "ore_kwh": 30.97,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T05:00:00+01:00",
+     "eur_mwh": 32.33,
+     "ore_kwh": 36.235,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T06:00:00+01:00",
+     "eur_mwh": 43.114,
+     "ore_kwh": 48.322,
      "source": "forecast"
     }
    ],
    "spark": [
-    41.222,
-    40.237,
-    37.223,
-    32.648,
-    31.398,
     32.38,
     30.562,
     31.075,
@@ -696,7 +751,12 @@
     79.352,
     79.958,
     109.48,
-    110.697
+    110.697,
+    124.37,
+    142.207,
+    120.59,
+    89.55,
+    79.53
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -706,9 +766,9 @@
    "zone": "SE3",
    "name": "Stockholm",
    "current": {
-    "ts": "2026-11-29T13:00:00+01:00",
-    "eur_mwh": 119.697,
-    "ore_kwh": 134.156,
+    "ts": "2026-11-29T18:00:00+01:00",
+    "eur_mwh": 115.898,
+    "ore_kwh": 129.898,
     "source": "official"
    },
    "hours": [
@@ -1002,23 +1062,48 @@
     },
     {
      "ts": "2026-12-01T00:00:00+01:00",
-     "eur_mwh": 101.365,
-     "ore_kwh": 113.61,
+     "eur_mwh": 108.925,
+     "ore_kwh": 122.083,
      "source": "forecast"
     },
     {
      "ts": "2026-12-01T01:00:00+01:00",
-     "eur_mwh": 101.058,
-     "ore_kwh": 113.266,
+     "eur_mwh": 107.029,
+     "ore_kwh": 119.958,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T02:00:00+01:00",
+     "eur_mwh": 103.699,
+     "ore_kwh": 116.226,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T03:00:00+01:00",
+     "eur_mwh": 101.64,
+     "ore_kwh": 113.918,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T04:00:00+01:00",
+     "eur_mwh": 100.641,
+     "ore_kwh": 112.798,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T05:00:00+01:00",
+     "eur_mwh": 104.098,
+     "ore_kwh": 116.673,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T06:00:00+01:00",
+     "eur_mwh": 112.007,
+     "ore_kwh": 125.537,
      "source": "forecast"
     }
    ],
    "spark": [
-    128.745,
-    125.04,
-    129.447,
-    127.41,
-    115.898,
     113.697,
     109.737,
     105.81,
@@ -1037,7 +1122,12 @@
     228.66,
     225.058,
     220.613,
-    229.498
+    229.498,
+    237.355,
+    246.928,
+    230.375,
+    222.097,
+    218.705
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -1047,9 +1137,9 @@
    "zone": "SE4",
    "name": "Malmö",
    "current": {
-    "ts": "2026-11-29T13:00:00+01:00",
-    "eur_mwh": 151.905,
-    "ore_kwh": 170.255,
+    "ts": "2026-11-29T18:00:00+01:00",
+    "eur_mwh": 155.317,
+    "ore_kwh": 174.079,
     "source": "official"
    },
    "hours": [
@@ -1343,23 +1433,48 @@
     },
     {
      "ts": "2026-12-01T00:00:00+01:00",
-     "eur_mwh": 147.063,
-     "ore_kwh": 164.828,
+     "eur_mwh": 151.304,
+     "ore_kwh": 169.582,
      "source": "forecast"
     },
     {
      "ts": "2026-12-01T01:00:00+01:00",
-     "eur_mwh": 154.709,
-     "ore_kwh": 173.398,
+     "eur_mwh": 156.908,
+     "ore_kwh": 175.862,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T02:00:00+01:00",
+     "eur_mwh": 131.852,
+     "ore_kwh": 147.78,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T03:00:00+01:00",
+     "eur_mwh": 133.39,
+     "ore_kwh": 149.504,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T04:00:00+01:00",
+     "eur_mwh": 145.74,
+     "ore_kwh": 163.345,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T05:00:00+01:00",
+     "eur_mwh": 140.934,
+     "ore_kwh": 157.959,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-01T06:00:00+01:00",
+     "eur_mwh": 124.659,
+     "ore_kwh": 139.718,
      "source": "forecast"
     }
    ],
    "spark": [
-    164.102,
-    158.337,
-    165.94,
-    167.305,
-    155.317,
     151.157,
     146.62,
     140.05,
@@ -1378,7 +1493,12 @@
     278.598,
     271.345,
     255.653,
-    256.998
+    256.998,
+    272.517,
+    270.702,
+    258.185,
+    256.822,
+    255.257
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -1826,8 +1946,9 @@
    "rows": 1920
   },
   "open_meteo": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=45)"
+   "ok": true,
+   "points": 9,
+   "rows": 3672
   },
   "entsoe_fundamentals": {
    "ok": true,
@@ -1844,7 +1965,7 @@
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 1171
+   "messages": 1175
   },
   "fuels": {
    "ok": true,
@@ -1872,7 +1993,7 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-11-29T17:00:00Z",
+ "next_expected_update_utc": "2026-11-30T05:30:00Z",
  "models": [
   {
    "id": "seasonal_naive",
