@@ -48,9 +48,10 @@ def _description() -> str:
     meta = _meta()
     try:
         wf = meta["walk_forward"]["overall"]
+        # The artifacts are trained on the newest weather; mae_v4 is the other variant.
         text += (
             f" Senast tränad {meta['trained_at'][:10]}. I test på de sex senaste månaderna, "
-            f"med omträning före varje månad: medelfel {str(wf['mae_v4']).replace('.', ',')} EUR/MWh mot "
+            f"med omträning före varje månad: medelfel {str(wf['mae_trained_on_newest_weather']).replace('.', ',')} EUR/MWh mot "
             f"{str(wf['mae_seasonal_naive']).replace('.', ',')} för den säsongsnaiva referensen. "
             "Testet är gjort på arkiverade prognoser, inte på skarpa – det avgörs på träffsäkerhetssidan."
         )

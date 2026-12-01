@@ -89,8 +89,10 @@ MODELS = [*BASE_MODELS, *DERIVED_MODELS]
 # that a high level reverts (asked directly, its q50 at 96 h in SE4 adds -36 at
 # a level of 200 and -98 at 280), and through the autumn 2026 shortage its SE4
 # bias reached -55 EUR/MWh. v4 sees no price level and fits lead 1 on its own;
-# in the walk-forward, against v3 refitted on the same folds, 28.8 vs 31.7 and
-# better at every lead. That is a hindcast; the rule below decides.
+# in the walk-forward, against v3 refitted on the same folds and both trained on
+# weather of the right age, 28.8 vs 31.7 and better at every lead. The shipped
+# v4 is trained on the newest weather and scored 28.3. That is a hindcast; the
+# rule above decides.
 DEFAULT_MODEL_ID = "lightgbm_v2"
 REFERENCE_MODEL_ID = "seasonal_naive"  # skill is measured against this one
 
@@ -103,7 +105,10 @@ REFERENCE_MODEL_ID = "seasonal_naive"  # skill is measured against this one
 # built on the scale — weather_scaled, shrunk_scaled and recency_scaled
 # directly, ensemble, market_scaled and horizon_hybrid through them — and
 # horizon_hybrid is the band donor below, so v2's published band changes too.
-# Flipping it made the back-test 1 % better in every zone (19.16 -> 18.96).
+# On the back-test hours that have weather (a third of them, from 2022-08-30),
+# flipping it took the MAE from 30.69 to 30.12, -1.9 %: SE1 1.0, SE2 1.2,
+# SE3 3.3, SE4 1.6 %. (First recorded as 1 % everywhere, 19.16 -> 18.96, which
+# was diluted by the hours without weather.)
 TEMP_SIGN_FIXED = "2026-11-19T17:32:00+01:00"
 MODEL_DEFINED_SINCE = {
     "weather_scaled": TEMP_SIGN_FIXED,

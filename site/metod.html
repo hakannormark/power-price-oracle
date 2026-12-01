@@ -178,12 +178,15 @@
         55 EUR/MWh från dygn 3. v4 ser ingen prisnivå alls: den räknar varje prisrörelse i
         förhållande till senaste veckans pris, så att en uppgång på 20 % är samma sak i SE1
         och i SE4. Dygnet närmast efter senast kända priser har en egen modell, och
-        osäkerhetsbandet kalibreras per elområde. I samma test som v3, på samma timmar, var
-        medelfelet 28,8 mot 31,7 EUR/MWh och lägre på varje horisont — men det är ett test på
-        arkiverade prognoser. Den blir standard bara om regeln ovan uppfylls på skarpa prognoser.</p>
+        osäkerhetsbandet kalibreras per elområde. I samma test som v3, på samma timmar
+        och med samma sorts träningsväder, var medelfelet 28,8 mot 31,7 EUR/MWh och lägre på
+        varje horisont. Modellen som körs är tränad på det färskaste vädret i stället och fick
+        28,3. Det är ett test på arkiverade prognoser, inte på skarpa. Den blir standard bara om regeln ovan uppfylls på skarpa prognoser.</p>
       <p>Samma dag rättades ett teckenfel i de väderskalade modellerna: en köldknäpp sänkte
-        prognosen i stället för att höja den. Rättningen gjorde backtestet 1 % bättre i alla
-        elområden. De berörda modellerna, och standardmodellens lånade band, poängsätts från
+        prognosen i stället för att höja den. På de timmar i backtestet där
+        väderdata finns blev medelfelet 1,9 % lägre (30,69 → 30,12 EUR/MWh), från 1,0 % i SE1
+        till 3,3 % i SE3. (Här stod tidigare 1 % i alla elområden; den siffran späddes ut av
+        timmar utan väderdata.) De berörda modellerna, och standardmodellens lånade band, poängsätts från
         och med rättningen som nya modeller.</p>
 
       <h2>Vad som faktiskt är mätt</h2>
