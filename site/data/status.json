@@ -1,7 +1,7 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T10:18:09+01:00",
- "run_id": "20261202T0918Z",
+ "generated_at": "2026-12-02T13:33:21+01:00",
+ "run_id": "20261202T1233Z",
  "degraded": false,
  "demo": false,
  "fx": {
@@ -9,17 +9,17 @@
   "rate": 11.196,
   "date": "2026-12-01",
   "source": "ECB",
-  "fetched_at": "2026-12-02T10:21:39+01:00",
+  "fetched_at": "2026-12-02T13:35:50+01:00",
   "stale": false
  },
  "sources": {
   "entsoe_prices": {
    "ok": true,
-   "rows": 384
+   "rows": 480
   },
   "entsoe_quarters": {
    "ok": true,
-   "rows": 1536
+   "rows": 1920
   },
   "open_meteo": {
    "ok": true,
@@ -28,9 +28,7 @@
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "rows": 360,
-   "error": "SE1 load: HTTPError",
-   "cache_filled": 61
+   "rows": 384
   },
   "svk_text": {
    "ok": true,
@@ -43,12 +41,12 @@
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 1291
+   "messages": 1304
   },
   "fuels": {
    "ok": true,
-   "rows": 129,
-   "added": 2
+   "rows": 130,
+   "added": 0
   },
   "euronext_futures": {
    "ok": true,
@@ -71,5 +69,5 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-02T12:30:00Z"
+ "next_expected_update_utc": "2026-12-02T17:00:00Z"
 }
