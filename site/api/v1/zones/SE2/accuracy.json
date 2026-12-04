@@ -1,9 +1,9 @@
 {
  "zone": "SE2",
  "zone_name": "Sundsvall",
- "generated_at": "2026-12-03T18:03:36+01:00",
+ "generated_at": "2026-12-04T06:33:02+01:00",
  "window_days": 90,
- "scored_from": "2026-09-05T00:00:00+02:00",
+ "scored_from": "2026-09-05T07:00:00+02:00",
  "scored_to": "2026-12-04T23:00:00+01:00",
  "unit": "EUR/MWh",
  "min_samples": 24,
@@ -36,13 +36,13 @@
  "metrics": {
   "seasonal_naive": {
    "0-24h": {
-    "n": 1602,
-    "mae": 36.671,
-    "rmse": 57.265,
-    "bias": 0.272,
-    "coverage80": 0.645,
-    "mape": 139.573,
-    "p50_corr": 0.075,
+    "n": 1588,
+    "mae": 36.851,
+    "rmse": 57.496,
+    "bias": 0.418,
+    "coverage80": 0.642,
+    "mape": 140.128,
+    "p50_corr": 0.073,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
@@ -1064,7 +1064,7 @@
  },
  "table": {
   "0-24h": {
-   "seasonal_naive": 36.671,
+   "seasonal_naive": 36.851,
    "weather_scaled": 58.901,
    "shrunk_scaled": 55.456,
    "recency_scaled": 36.09,
