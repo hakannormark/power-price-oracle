@@ -1,9 +1,9 @@
 {
  "zone": "SE4",
  "zone_name": "Malmö",
- "generated_at": "2026-12-04T13:33:14+01:00",
+ "generated_at": "2026-12-04T18:03:42+01:00",
  "window_days": 90,
- "scored_from": "2026-09-05T14:00:00+02:00",
+ "scored_from": "2026-09-05T19:00:00+02:00",
  "scored_to": "2026-12-05T23:00:00+01:00",
  "unit": "EUR/MWh",
  "min_samples": 24,
@@ -47,13 +47,13 @@
     "skill_vs_naive": 0.0
    },
    "24-48h": {
-    "n": 7275,
-    "mae": 84.179,
-    "rmse": 107.766,
-    "bias": -12.948,
+    "n": 7265,
+    "mae": 84.253,
+    "rmse": 107.823,
+    "bias": -13.004,
     "coverage80": 0.606,
-    "mape": 116.613,
-    "p50_corr": 0.477,
+    "mape": 116.492,
+    "p50_corr": 0.476,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
@@ -1079,7 +1079,7 @@
    "v2_v3_blend": 42.847
   },
   "24-48h": {
-   "seasonal_naive": 84.179,
+   "seasonal_naive": 84.253,
    "weather_scaled": 54.944,
    "shrunk_scaled": 52.289,
    "recency_scaled": 64.343,
