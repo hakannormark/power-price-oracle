@@ -1,9 +1,9 @@
 {
  "zone": "SE3",
  "zone_name": "Stockholm",
- "generated_at": "2026-12-04T06:33:02+01:00",
+ "generated_at": "2026-12-04T10:17:58+01:00",
  "window_days": 90,
- "scored_from": "2026-09-05T07:00:00+02:00",
+ "scored_from": "2026-09-05T11:00:00+02:00",
  "scored_to": "2026-12-04T23:00:00+01:00",
  "unit": "EUR/MWh",
  "min_samples": 24,
@@ -36,23 +36,23 @@
  "metrics": {
   "seasonal_naive": {
    "0-24h": {
-    "n": 1588,
-    "mae": 56.163,
-    "rmse": 69.963,
-    "bias": -6.597,
-    "coverage80": 0.624,
-    "mape": 114.402,
-    "p50_corr": 0.45,
+    "n": 1581,
+    "mae": 56.359,
+    "rmse": 70.113,
+    "bias": -6.574,
+    "coverage80": 0.622,
+    "mape": 114.59,
+    "p50_corr": 0.446,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "24-48h": {
-    "n": 7201,
-    "mae": 62.381,
-    "rmse": 78.501,
+    "n": 7200,
+    "mae": 62.389,
+    "rmse": 78.507,
     "bias": -8.126,
     "coverage80": 0.602,
-    "mape": 103.769,
+    "mape": 103.774,
     "p50_corr": 0.504,
     "enough_data": true,
     "skill_vs_naive": 0.0
@@ -1064,7 +1064,7 @@
  },
  "table": {
   "0-24h": {
-   "seasonal_naive": 56.163,
+   "seasonal_naive": 56.359,
    "weather_scaled": 53.641,
    "shrunk_scaled": 49.298,
    "recency_scaled": 38.545,
@@ -1079,7 +1079,7 @@
    "v2_v3_blend": 37.407
   },
   "24-48h": {
-   "seasonal_naive": 62.381,
+   "seasonal_naive": 62.389,
    "weather_scaled": 56.32,
    "shrunk_scaled": 53.299,
    "recency_scaled": 50.234,

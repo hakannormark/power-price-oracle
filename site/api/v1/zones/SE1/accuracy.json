@@ -1,9 +1,9 @@
 {
  "zone": "SE1",
  "zone_name": "Luleå",
- "generated_at": "2026-12-04T06:33:02+01:00",
+ "generated_at": "2026-12-04T10:17:58+01:00",
  "window_days": 90,
- "scored_from": "2026-09-05T07:00:00+02:00",
+ "scored_from": "2026-09-05T11:00:00+02:00",
  "scored_to": "2026-12-04T23:00:00+01:00",
  "unit": "EUR/MWh",
  "min_samples": 24,
@@ -36,24 +36,24 @@
  "metrics": {
   "seasonal_naive": {
    "0-24h": {
-    "n": 1588,
-    "mae": 31.642,
-    "rmse": 50.066,
-    "bias": -0.133,
-    "coverage80": 0.625,
-    "mape": 134.525,
-    "p50_corr": 0.15,
+    "n": 1581,
+    "mae": 31.737,
+    "rmse": 50.172,
+    "bias": -0.088,
+    "coverage80": 0.623,
+    "mape": 134.843,
+    "p50_corr": 0.149,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "24-48h": {
-    "n": 7201,
-    "mae": 37.111,
-    "rmse": 59.292,
-    "bias": -0.28,
+    "n": 7200,
+    "mae": 37.116,
+    "rmse": 59.296,
+    "bias": -0.279,
     "coverage80": 0.645,
-    "mape": 139.517,
-    "p50_corr": 0.144,
+    "mape": 139.528,
+    "p50_corr": 0.143,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
@@ -1064,7 +1064,7 @@
  },
  "table": {
   "0-24h": {
-   "seasonal_naive": 31.642,
+   "seasonal_naive": 31.737,
    "weather_scaled": 63.999,
    "shrunk_scaled": 58.471,
    "recency_scaled": 33.148,
@@ -1079,7 +1079,7 @@
    "v2_v3_blend": 23.575
   },
   "24-48h": {
-   "seasonal_naive": 37.111,
+   "seasonal_naive": 37.116,
    "weather_scaled": 67.372,
    "shrunk_scaled": 62.953,
    "recency_scaled": 49.918,
