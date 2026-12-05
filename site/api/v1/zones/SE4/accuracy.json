@@ -1,9 +1,9 @@
 {
  "zone": "SE4",
  "zone_name": "Malmö",
- "generated_at": "2026-12-05T06:32:56+01:00",
+ "generated_at": "2026-12-05T10:17:41+01:00",
  "window_days": 90,
- "scored_from": "2026-09-06T07:00:00+02:00",
+ "scored_from": "2026-09-06T11:00:00+02:00",
  "scored_to": "2026-12-05T23:00:00+01:00",
  "unit": "EUR/MWh",
  "min_samples": 24,
@@ -36,34 +36,34 @@
  "metrics": {
   "seasonal_naive": {
    "0-24h": {
-    "n": 1592,
-    "mae": 79.066,
-    "rmse": 100.68,
-    "bias": -10.318,
-    "coverage80": 0.642,
-    "mape": 142.183,
-    "p50_corr": 0.384,
+    "n": 1588,
+    "mae": 79.174,
+    "rmse": 100.78,
+    "bias": -10.264,
+    "coverage80": 0.641,
+    "mape": 142.35,
+    "p50_corr": 0.382,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "24-48h": {
-    "n": 7227,
-    "mae": 84.466,
-    "rmse": 108.033,
-    "bias": -13.174,
+    "n": 7212,
+    "mae": 84.563,
+    "rmse": 108.124,
+    "bias": -13.129,
     "coverage80": 0.604,
-    "mape": 116.227,
-    "p50_corr": 0.473,
+    "mape": 116.317,
+    "p50_corr": 0.472,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "48-72h": {
-    "n": 8541,
-    "mae": 85.542,
-    "rmse": 109.587,
-    "bias": -12.961,
+    "n": 8540,
+    "mae": 85.552,
+    "rmse": 109.593,
+    "bias": -12.964,
     "coverage80": 0.6,
-    "mape": 112.275,
+    "mape": 112.272,
     "p50_corr": 0.46,
     "enough_data": true,
     "skill_vs_naive": 0.0
@@ -1064,7 +1064,7 @@
  },
  "table": {
   "0-24h": {
-   "seasonal_naive": 79.066,
+   "seasonal_naive": 79.174,
    "weather_scaled": 48.51,
    "shrunk_scaled": 45.826,
    "recency_scaled": 49.06,
@@ -1079,7 +1079,7 @@
    "v2_v3_blend": 42.847
   },
   "24-48h": {
-   "seasonal_naive": 84.466,
+   "seasonal_naive": 84.563,
    "weather_scaled": 54.944,
    "shrunk_scaled": 52.289,
    "recency_scaled": 64.343,
@@ -1094,7 +1094,7 @@
    "v2_v3_blend": 56.467
   },
   "48-72h": {
-   "seasonal_naive": 85.542,
+   "seasonal_naive": 85.552,
    "weather_scaled": 58.299,
    "shrunk_scaled": 54.886,
    "recency_scaled": 55.925,
