@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:39:55+01:00",
+ "generated_at": "2026-12-07T18:11:28+01:00",
  "passed": 9,
  "total": 9,
  "checks": [
@@ -8,21 +8,21 @@
    "title": "Prishistoriken är komplett",
    "method": "Varje timme sedan 2015 finns en gång per elområde.",
    "ok": true,
-   "detail": "418 456 timpriser sedan 2015-01-01; saknade timmar: 0, dubbletter: 0."
+   "detail": "418 552 timpriser sedan 2015-01-01; saknade timmar: 0, dubbletter: 0."
   },
   {
    "id": "price_source",
    "title": "Priserna stämmer med en oberoende källa",
    "method": "Lagrade timpriser jämförs med energy-charts.info (Fraunhofer ISE), som hämtar från ENTSO-E på egen väg.",
    "ok": true,
-   "detail": "Hela historiken jämförd 2026-10-07: 345 328 timmar, 0 avviker (före rättning: 3, alla i ett dygn i SE2 2022). Senaste löpande kontroll 2026-11-30: 4 420 timmar 2026-10-15–2026-11-29, 0 avviker."
+   "detail": "Hela historiken jämförd 2026-10-07: 345 328 timmar, 0 avviker (före rättning: 3, alla i ett dygn i SE2 2022). Senaste löpande kontroll 2026-12-07: 4 420 timmar 2026-10-22–2026-12-06, 0 avviker."
   },
   {
    "id": "site_prices",
    "title": "Sidorna visar de lagrade priserna",
    "method": "Priser på elområdessidorna jämförs med lagret, och öre/kWh med EUR/MWh gånger ECB-kursen.",
    "ok": true,
-   "detail": "236 visade timpriser jämförda med lagrade priser och växelkursen; 0 avviker."
+   "detail": "408 visade timpriser jämförda med lagrade priser och växelkursen; 0 avviker."
   },
   {
    "id": "forecast_bands",
@@ -36,7 +36,7 @@
    "title": "Träffsäkerheten är rätt räknad",
    "method": "Standardmodellens medelfel räknas om direkt ur prognosloggen och utfallen, utan poängsättningskoden.",
    "ok": true,
-   "detail": "Standardmodellens medelfel (lightgbm_v2) omräknat ur prognosloggen och utfallen, per horisont i EUR/MWh: 0-24h: 29.43, 24-48h: 35.59, 48-72h: 42.43, 72-96h: 45.38, 96-120h: 45.43, 120-144h: 47.71, 144-168h: 49.31. Största skillnad mot träffsäkerhetssidan: 0.000."
+   "detail": "Standardmodellens medelfel (lightgbm_v2) omräknat ur prognosloggen och utfallen, per horisont i EUR/MWh: 0-24h: 29.27, 24-48h: 35.49, 48-72h: 42.34, 72-96h: 45.27, 96-120h: 45.38, 120-144h: 47.73, 144-168h: 49.38. Största skillnad mot träffsäkerhetssidan: 0.000."
   },
   {
    "id": "battery_optimiser",
