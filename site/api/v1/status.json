@@ -1,15 +1,15 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T13:33:09+01:00",
- "run_id": "20261209T1233Z",
+ "generated_at": "2026-12-09T18:04:12+01:00",
+ "run_id": "20261209T1704Z",
  "degraded": false,
  "demo": false,
  "fx": {
   "pair": "EUR/SEK",
-  "rate": 11.2315,
-  "date": "2026-12-08",
+  "rate": 11.243,
+  "date": "2026-12-09",
   "source": "ECB",
-  "fetched_at": "2026-12-09T13:38:59+01:00",
+  "fetched_at": "2026-12-09T18:09:39+01:00",
   "stale": false
  },
  "sources": {
@@ -28,9 +28,7 @@
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "rows": 360,
-   "error": "SE2 load: HTTPError",
-   "cache_filled": 82
+   "rows": 384
   },
   "svk_text": {
    "ok": true,
@@ -38,17 +36,17 @@
   },
   "ecb_fx": {
    "ok": true,
-   "rate": 11.2315,
-   "date": "2026-12-08"
+   "rate": 11.243,
+   "date": "2026-12-09"
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 1301
+   "messages": 1306
   },
   "fuels": {
    "ok": true,
    "rows": 131,
-   "added": 1
+   "added": 0
   },
   "euronext_futures": {
    "ok": true,
@@ -71,5 +69,5 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-09T17:00:00Z"
+ "next_expected_update_utc": "2026-12-10T05:30:00Z"
 }
