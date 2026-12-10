@@ -1,25 +1,37 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T13:33:28+01:00",
- "run_id": "20261210T1233Z",
+ "generated_at": "2026-12-10T18:04:04+01:00",
+ "run_id": "20261210T1704Z",
  "degraded": false,
  "demo": false,
  "fx": {
   "pair": "EUR/SEK",
-  "rate": 11.243,
-  "date": "2026-12-09",
+  "rate": 11.2745,
+  "date": "2026-12-10",
   "source": "ECB",
-  "fetched_at": "2026-12-10T13:38:06+01:00",
+  "fetched_at": "2026-12-10T18:07:56+01:00",
   "stale": false
  },
  "sources": {
   "entsoe_prices": {
-   "ok": true,
-   "rows": 480
+   "ok": false,
+   "rows": 0,
+   "error": "SE1: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A44P&out_Domain=10Y1001A1001A44P&periodStart=202612062300&periodEnd=202612112300&secu; SE2: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A45N&out_Domain=10Y1001A1001A45N&periodStart=202612062300&periodEnd=202612112300&secu; SE3: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A46L&out_Domain=10Y1001A1001A46L&periodStart=202612062300&periodEnd=202612112300&secu; SE4: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A47J&out_Domain=10Y1001A1001A47J&periodStart=202612062300&periodEnd=202612112300&secu"
   },
   "entsoe_quarters": {
+   "ok": false,
+   "rows": 0,
+   "error": "SE1: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A44P&out_Domain=10Y1001A1001A44P&periodStart=202612062300&periodEnd=202612112300&secu; SE2: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A45N&out_Domain=10Y1001A1001A45N&periodStart=202612062300&periodEnd=202612112300&secu; SE3: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A46L&out_Domain=10Y1001A1001A46L&periodStart=202612062300&periodEnd=202612112300&secu; SE4: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A47J&out_Domain=10Y1001A1001A47J&periodStart=202612062300&periodEnd=202612112300&secu"
+  },
+  "elpriset_prices": {
    "ok": true,
-   "rows": 1920
+   "rows": 480,
+   "via": "elpriset"
+  },
+  "elpriset_quarters": {
+   "ok": true,
+   "rows": 1920,
+   "via": "elpriset"
   },
   "open_meteo": {
    "ok": true,
@@ -28,7 +40,8 @@
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "rows": 384
+   "error": "SE1 load: HTTPError; SE1 generation: HTTPError; SE2 load: HTTPError; SE2 generation: HTTPError; SE3 load: HTTPError; SE3 generation: HTTPError; SE4 load: HTTPError; SE4 generation: HTTPError",
+   "cache_filled": 732
   },
   "svk_text": {
    "ok": true,
@@ -36,12 +49,12 @@
   },
   "ecb_fx": {
    "ok": true,
-   "rate": 11.243,
-   "date": "2026-12-09"
+   "rate": 11.2745,
+   "date": "2026-12-10"
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 1259
+   "messages": 1284
   },
   "fuels": {
    "ok": true,
@@ -69,5 +82,5 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-10T17:00:00Z"
+ "next_expected_update_utc": "2026-12-11T05:30:00Z"
 }
