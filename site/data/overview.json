@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T18:04:04+01:00",
- "run_id": "20261210T1704Z",
+ "generated_at": "2026-12-11T06:33:14+01:00",
+ "run_id": "20261211T0533Z",
  "degraded": false,
  "demo": false,
  "unit": "EUR/MWh",
@@ -12,168 +12,24 @@
   "rate": 11.2745,
   "date": "2026-12-10",
   "source": "ECB",
-  "fetched_at": "2026-12-10T18:07:56+01:00",
+  "fetched_at": "2026-12-11T06:36:38+01:00",
   "stale": false
  },
  "title_sv": "Spotprognos",
  "subtitle_sv": "Veckoprognos för Nord Pool SE1–SE4",
- "blurb_sv": "Fem kärnkraftsblock är helt eller delvis ur drift — det stramar åt SE3.",
+ "blurb_sv": "Kylan driver förbrukningen uppåt och lyfter prisnivån i hela landet.",
  "repo_url": "https://github.com/hakannormark/power-price-oracle",
  "zones": [
   {
    "zone": "SE1",
    "name": "Luleå",
    "current": {
-    "ts": "2026-12-10T18:00:00+01:00",
-    "eur_mwh": 50.04,
-    "ore_kwh": 56.418,
+    "ts": "2026-12-11T06:00:00+01:00",
+    "eur_mwh": 124.517,
+    "ore_kwh": 140.387,
     "source": "official"
    },
    "hours": [
-    {
-     "ts": "2026-12-10T00:00:00+01:00",
-     "eur_mwh": 33.54,
-     "ore_kwh": 37.815,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T01:00:00+01:00",
-     "eur_mwh": 31.155,
-     "ore_kwh": 35.126,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T02:00:00+01:00",
-     "eur_mwh": 30.66,
-     "ore_kwh": 34.568,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T03:00:00+01:00",
-     "eur_mwh": 30.753,
-     "ore_kwh": 34.672,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T04:00:00+01:00",
-     "eur_mwh": 31.015,
-     "ore_kwh": 34.968,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T05:00:00+01:00",
-     "eur_mwh": 39.648,
-     "ore_kwh": 44.701,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T06:00:00+01:00",
-     "eur_mwh": 51.035,
-     "ore_kwh": 57.539,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T07:00:00+01:00",
-     "eur_mwh": 48.355,
-     "ore_kwh": 54.518,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T08:00:00+01:00",
-     "eur_mwh": 46.242,
-     "ore_kwh": 52.136,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T09:00:00+01:00",
-     "eur_mwh": 43.885,
-     "ore_kwh": 49.478,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T10:00:00+01:00",
-     "eur_mwh": 44.64,
-     "ore_kwh": 50.329,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T11:00:00+01:00",
-     "eur_mwh": 42.75,
-     "ore_kwh": 48.198,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T12:00:00+01:00",
-     "eur_mwh": 42.913,
-     "ore_kwh": 48.382,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T13:00:00+01:00",
-     "eur_mwh": 45.593,
-     "ore_kwh": 51.404,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T14:00:00+01:00",
-     "eur_mwh": 58.957,
-     "ore_kwh": 66.471,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T15:00:00+01:00",
-     "eur_mwh": 59.617,
-     "ore_kwh": 67.215,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T16:00:00+01:00",
-     "eur_mwh": 50.825,
-     "ore_kwh": 57.303,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T17:00:00+01:00",
-     "eur_mwh": 48.377,
-     "ore_kwh": 54.543,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T18:00:00+01:00",
-     "eur_mwh": 50.04,
-     "ore_kwh": 56.418,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T19:00:00+01:00",
-     "eur_mwh": 54.362,
-     "ore_kwh": 61.29,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T20:00:00+01:00",
-     "eur_mwh": 53.89,
-     "ore_kwh": 60.758,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T21:00:00+01:00",
-     "eur_mwh": 52.845,
-     "ore_kwh": 59.58,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T22:00:00+01:00",
-     "eur_mwh": 52.595,
-     "ore_kwh": 59.298,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T23:00:00+01:00",
-     "eur_mwh": 53.45,
-     "ore_kwh": 60.262,
-     "source": "official"
-    },
     {
      "ts": "2026-12-11T00:00:00+01:00",
      "eur_mwh": 73.845,
@@ -320,60 +176,120 @@
     },
     {
      "ts": "2026-12-12T00:00:00+01:00",
-     "eur_mwh": 34.119,
-     "ore_kwh": 38.467,
+     "eur_mwh": 38.356,
+     "ore_kwh": 43.244,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T01:00:00+01:00",
-     "eur_mwh": 33.222,
-     "ore_kwh": 37.456,
+     "eur_mwh": 36.745,
+     "ore_kwh": 41.428,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T02:00:00+01:00",
-     "eur_mwh": 29.584,
-     "ore_kwh": 33.354,
+     "eur_mwh": 42.34,
+     "ore_kwh": 47.736,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T03:00:00+01:00",
-     "eur_mwh": 34.984,
-     "ore_kwh": 39.443,
+     "eur_mwh": 37.527,
+     "ore_kwh": 42.31,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T04:00:00+01:00",
-     "eur_mwh": 30.673,
-     "ore_kwh": 34.582,
+     "eur_mwh": 32.636,
+     "ore_kwh": 36.795,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T05:00:00+01:00",
-     "eur_mwh": 41.595,
-     "ore_kwh": 46.896,
+     "eur_mwh": 40.637,
+     "ore_kwh": 45.816,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T06:00:00+01:00",
-     "eur_mwh": 68.524,
-     "ore_kwh": 77.257,
+     "eur_mwh": 61.602,
+     "ore_kwh": 69.453,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T07:00:00+01:00",
+     "eur_mwh": 62.541,
+     "ore_kwh": 70.512,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T08:00:00+01:00",
+     "eur_mwh": 66.69,
+     "ore_kwh": 75.19,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T09:00:00+01:00",
+     "eur_mwh": 64.636,
+     "ore_kwh": 72.874,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T10:00:00+01:00",
+     "eur_mwh": 76.921,
+     "ore_kwh": 86.725,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T11:00:00+01:00",
+     "eur_mwh": 71.981,
+     "ore_kwh": 81.155,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T12:00:00+01:00",
+     "eur_mwh": 68.533,
+     "ore_kwh": 77.268,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T13:00:00+01:00",
+     "eur_mwh": 65.81,
+     "ore_kwh": 74.197,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T14:00:00+01:00",
+     "eur_mwh": 65.286,
+     "ore_kwh": 73.607,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T15:00:00+01:00",
+     "eur_mwh": 66.248,
+     "ore_kwh": 74.691,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T16:00:00+01:00",
+     "eur_mwh": 68.061,
+     "ore_kwh": 76.735,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T17:00:00+01:00",
+     "eur_mwh": 69.686,
+     "ore_kwh": 78.567,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T18:00:00+01:00",
+     "eur_mwh": 69.717,
+     "ore_kwh": 78.602,
      "source": "forecast"
     }
    ],
    "spark": [
-    54.362,
-    53.89,
-    52.845,
-    52.595,
-    53.45,
-    73.845,
-    69.632,
-    68.082,
-    63.153,
-    63.83,
-    96.685,
-    124.517,
     143.165,
     139.942,
     135.235,
@@ -385,166 +301,34 @@
     132.137,
     136.565,
     145.09,
-    137.912
+    137.912,
+    125.343,
+    111.422,
+    95.767,
+    70.225,
+    59.072,
+    38.356,
+    36.745,
+    42.34,
+    37.527,
+    32.636,
+    40.637,
+    61.602
    ],
-   "regime": "normal",
-   "regime_label_sv": "Normalläge",
-   "headline_sv": "Inget som sticker ut — SE1 följer ett normalt veckomönster."
+   "regime": "cold_tight",
+   "regime_label_sv": "Kallt och ansträngt",
+   "headline_sv": "Kallt väder kommande dygn — högre förbrukning lyfter priset i SE1."
   },
   {
    "zone": "SE2",
    "name": "Sundsvall",
    "current": {
-    "ts": "2026-12-10T18:00:00+01:00",
-    "eur_mwh": 56.915,
-    "ore_kwh": 64.169,
+    "ts": "2026-12-11T06:00:00+01:00",
+    "eur_mwh": 124.38,
+    "ore_kwh": 140.232,
     "source": "official"
    },
    "hours": [
-    {
-     "ts": "2026-12-10T00:00:00+01:00",
-     "eur_mwh": 37.652,
-     "ore_kwh": 42.451,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T01:00:00+01:00",
-     "eur_mwh": 34.955,
-     "ore_kwh": 39.41,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T02:00:00+01:00",
-     "eur_mwh": 34.442,
-     "ore_kwh": 38.832,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T03:00:00+01:00",
-     "eur_mwh": 34.475,
-     "ore_kwh": 38.869,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T04:00:00+01:00",
-     "eur_mwh": 34.705,
-     "ore_kwh": 39.128,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T05:00:00+01:00",
-     "eur_mwh": 45.023,
-     "ore_kwh": 50.761,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T06:00:00+01:00",
-     "eur_mwh": 58.837,
-     "ore_kwh": 66.336,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T07:00:00+01:00",
-     "eur_mwh": 55.34,
-     "ore_kwh": 62.393,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T08:00:00+01:00",
-     "eur_mwh": 52.837,
-     "ore_kwh": 59.571,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T09:00:00+01:00",
-     "eur_mwh": 49.895,
-     "ore_kwh": 56.254,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T10:00:00+01:00",
-     "eur_mwh": 50.672,
-     "ore_kwh": 57.13,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T11:00:00+01:00",
-     "eur_mwh": 48.332,
-     "ore_kwh": 54.492,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T12:00:00+01:00",
-     "eur_mwh": 48.12,
-     "ore_kwh": 54.253,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T13:00:00+01:00",
-     "eur_mwh": 51.203,
-     "ore_kwh": 57.729,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T14:00:00+01:00",
-     "eur_mwh": 67.778,
-     "ore_kwh": 76.416,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T15:00:00+01:00",
-     "eur_mwh": 68.558,
-     "ore_kwh": 77.296,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T16:00:00+01:00",
-     "eur_mwh": 57.898,
-     "ore_kwh": 65.277,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T17:00:00+01:00",
-     "eur_mwh": 54.885,
-     "ore_kwh": 61.88,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T18:00:00+01:00",
-     "eur_mwh": 56.915,
-     "ore_kwh": 64.169,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T19:00:00+01:00",
-     "eur_mwh": 62.025,
-     "ore_kwh": 69.93,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T20:00:00+01:00",
-     "eur_mwh": 61.793,
-     "ore_kwh": 69.669,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T21:00:00+01:00",
-     "eur_mwh": 60.51,
-     "ore_kwh": 68.222,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T22:00:00+01:00",
-     "eur_mwh": 59.955,
-     "ore_kwh": 67.596,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T23:00:00+01:00",
-     "eur_mwh": 61.02,
-     "ore_kwh": 68.797,
-     "source": "official"
-    },
     {
      "ts": "2026-12-11T00:00:00+01:00",
      "eur_mwh": 84.078,
@@ -691,60 +475,120 @@
     },
     {
      "ts": "2026-12-12T00:00:00+01:00",
-     "eur_mwh": 41.639,
-     "ore_kwh": 46.946,
+     "eur_mwh": 47.046,
+     "ore_kwh": 53.042,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T01:00:00+01:00",
-     "eur_mwh": 36.874,
-     "ore_kwh": 41.574,
+     "eur_mwh": 41.576,
+     "ore_kwh": 46.875,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T02:00:00+01:00",
-     "eur_mwh": 37.821,
-     "ore_kwh": 42.641,
+     "eur_mwh": 43.674,
+     "ore_kwh": 49.24,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T03:00:00+01:00",
-     "eur_mwh": 40.059,
-     "ore_kwh": 45.165,
+     "eur_mwh": 42.672,
+     "ore_kwh": 48.111,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T04:00:00+01:00",
-     "eur_mwh": 35.049,
-     "ore_kwh": 39.516,
+     "eur_mwh": 39.816,
+     "ore_kwh": 44.891,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T05:00:00+01:00",
-     "eur_mwh": 49.631,
-     "ore_kwh": 55.956,
+     "eur_mwh": 50.323,
+     "ore_kwh": 56.737,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T06:00:00+01:00",
-     "eur_mwh": 68.799,
-     "ore_kwh": 77.567,
+     "eur_mwh": 68.285,
+     "ore_kwh": 76.988,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T07:00:00+01:00",
+     "eur_mwh": 67.341,
+     "ore_kwh": 75.924,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T08:00:00+01:00",
+     "eur_mwh": 66.941,
+     "ore_kwh": 75.473,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T09:00:00+01:00",
+     "eur_mwh": 71.647,
+     "ore_kwh": 80.778,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T10:00:00+01:00",
+     "eur_mwh": 73.047,
+     "ore_kwh": 82.357,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T11:00:00+01:00",
+     "eur_mwh": 66.044,
+     "ore_kwh": 74.461,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T12:00:00+01:00",
+     "eur_mwh": 65.267,
+     "ore_kwh": 73.585,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T13:00:00+01:00",
+     "eur_mwh": 65.727,
+     "ore_kwh": 74.104,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T14:00:00+01:00",
+     "eur_mwh": 66.669,
+     "ore_kwh": 75.166,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T15:00:00+01:00",
+     "eur_mwh": 66.243,
+     "ore_kwh": 74.686,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T16:00:00+01:00",
+     "eur_mwh": 69.251,
+     "ore_kwh": 78.077,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T17:00:00+01:00",
+     "eur_mwh": 70.48,
+     "ore_kwh": 79.463,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T18:00:00+01:00",
+     "eur_mwh": 69.005,
+     "ore_kwh": 77.8,
      "source": "forecast"
     }
    ],
    "spark": [
-    62.025,
-    61.793,
-    60.51,
-    59.955,
-    61.02,
-    84.078,
-    78.828,
-    77.115,
-    71.2,
-    71.07,
-    101.175,
-    124.38,
     141.715,
     137.91,
     132.81,
@@ -756,7 +600,19 @@
     128.14,
     137.8,
     144.235,
-    138.84
+    138.84,
+    126.953,
+    113.255,
+    97.882,
+    72.3,
+    61.942,
+    47.046,
+    41.576,
+    43.674,
+    42.672,
+    39.816,
+    50.323,
+    68.285
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -766,156 +622,12 @@
    "zone": "SE3",
    "name": "Stockholm",
    "current": {
-    "ts": "2026-12-10T18:00:00+01:00",
-    "eur_mwh": 149.225,
-    "ore_kwh": 168.244,
+    "ts": "2026-12-11T06:00:00+01:00",
+    "eur_mwh": 150.782,
+    "ore_kwh": 169.999,
     "source": "official"
    },
    "hours": [
-    {
-     "ts": "2026-12-10T00:00:00+01:00",
-     "eur_mwh": 123.387,
-     "ore_kwh": 139.113,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T01:00:00+01:00",
-     "eur_mwh": 113.642,
-     "ore_kwh": 128.126,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T02:00:00+01:00",
-     "eur_mwh": 108.302,
-     "ore_kwh": 122.105,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T03:00:00+01:00",
-     "eur_mwh": 99.86,
-     "ore_kwh": 112.587,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T04:00:00+01:00",
-     "eur_mwh": 99.948,
-     "ore_kwh": 112.686,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T05:00:00+01:00",
-     "eur_mwh": 108.905,
-     "ore_kwh": 122.785,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T06:00:00+01:00",
-     "eur_mwh": 123.485,
-     "ore_kwh": 139.223,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T07:00:00+01:00",
-     "eur_mwh": 142.42,
-     "ore_kwh": 160.571,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T08:00:00+01:00",
-     "eur_mwh": 151.803,
-     "ore_kwh": 171.15,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T09:00:00+01:00",
-     "eur_mwh": 154.2,
-     "ore_kwh": 173.853,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T10:00:00+01:00",
-     "eur_mwh": 145.403,
-     "ore_kwh": 163.935,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T11:00:00+01:00",
-     "eur_mwh": 141.648,
-     "ore_kwh": 159.701,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T12:00:00+01:00",
-     "eur_mwh": 137.76,
-     "ore_kwh": 155.318,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T13:00:00+01:00",
-     "eur_mwh": 135.69,
-     "ore_kwh": 152.984,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T14:00:00+01:00",
-     "eur_mwh": 141.405,
-     "ore_kwh": 159.427,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T15:00:00+01:00",
-     "eur_mwh": 143.523,
-     "ore_kwh": 161.815,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T16:00:00+01:00",
-     "eur_mwh": 146.865,
-     "ore_kwh": 165.583,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T17:00:00+01:00",
-     "eur_mwh": 149.27,
-     "ore_kwh": 168.294,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T18:00:00+01:00",
-     "eur_mwh": 149.225,
-     "ore_kwh": 168.244,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T19:00:00+01:00",
-     "eur_mwh": 144.613,
-     "ore_kwh": 163.044,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T20:00:00+01:00",
-     "eur_mwh": 138.875,
-     "ore_kwh": 156.575,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T21:00:00+01:00",
-     "eur_mwh": 132.73,
-     "ore_kwh": 149.646,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T22:00:00+01:00",
-     "eur_mwh": 125.058,
-     "ore_kwh": 140.997,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T23:00:00+01:00",
-     "eur_mwh": 121.63,
-     "ore_kwh": 137.132,
-     "source": "official"
-    },
     {
      "ts": "2026-12-11T00:00:00+01:00",
      "eur_mwh": 134.89,
@@ -1062,60 +774,120 @@
     },
     {
      "ts": "2026-12-12T00:00:00+01:00",
-     "eur_mwh": 99.283,
-     "ore_kwh": 111.937,
+     "eur_mwh": 114.353,
+     "ore_kwh": 128.927,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T01:00:00+01:00",
-     "eur_mwh": 114.836,
-     "ore_kwh": 129.472,
+     "eur_mwh": 115.71,
+     "ore_kwh": 130.457,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T02:00:00+01:00",
-     "eur_mwh": 110.087,
-     "ore_kwh": 124.118,
+     "eur_mwh": 116.494,
+     "ore_kwh": 131.341,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T03:00:00+01:00",
-     "eur_mwh": 106.765,
-     "ore_kwh": 120.372,
+     "eur_mwh": 108.733,
+     "ore_kwh": 122.591,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T04:00:00+01:00",
-     "eur_mwh": 108.399,
-     "ore_kwh": 122.214,
+     "eur_mwh": 106.11,
+     "ore_kwh": 119.634,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T05:00:00+01:00",
-     "eur_mwh": 114.496,
-     "ore_kwh": 129.089,
+     "eur_mwh": 115.033,
+     "ore_kwh": 129.694,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T06:00:00+01:00",
-     "eur_mwh": 122.752,
-     "ore_kwh": 138.397,
+     "eur_mwh": 119.961,
+     "ore_kwh": 135.25,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T07:00:00+01:00",
+     "eur_mwh": 138.413,
+     "ore_kwh": 156.054,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T08:00:00+01:00",
+     "eur_mwh": 146.004,
+     "ore_kwh": 164.612,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T09:00:00+01:00",
+     "eur_mwh": 130.829,
+     "ore_kwh": 147.503,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T10:00:00+01:00",
+     "eur_mwh": 122.667,
+     "ore_kwh": 138.301,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T11:00:00+01:00",
+     "eur_mwh": 136.776,
+     "ore_kwh": 154.208,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T12:00:00+01:00",
+     "eur_mwh": 134.234,
+     "ore_kwh": 151.342,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T13:00:00+01:00",
+     "eur_mwh": 122.224,
+     "ore_kwh": 137.801,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T14:00:00+01:00",
+     "eur_mwh": 122.453,
+     "ore_kwh": 138.06,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T15:00:00+01:00",
+     "eur_mwh": 133.659,
+     "ore_kwh": 150.694,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T16:00:00+01:00",
+     "eur_mwh": 160.251,
+     "ore_kwh": 180.675,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T17:00:00+01:00",
+     "eur_mwh": 151.979,
+     "ore_kwh": 171.349,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T18:00:00+01:00",
+     "eur_mwh": 138.446,
+     "ore_kwh": 156.091,
      "source": "forecast"
     }
    ],
    "spark": [
-    144.613,
-    138.875,
-    132.73,
-    125.058,
-    121.63,
-    134.89,
-    130.525,
-    125.14,
-    118.87,
-    117.58,
-    130.445,
-    150.782,
     178.042,
     184.243,
     180.593,
@@ -1127,7 +899,19 @@
     166.968,
     176.642,
     186.338,
-    183.655
+    183.655,
+    176.55,
+    168.055,
+    160.805,
+    152.303,
+    139.327,
+    114.353,
+    115.71,
+    116.494,
+    108.733,
+    106.11,
+    115.033,
+    119.961
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -1137,156 +921,12 @@
    "zone": "SE4",
    "name": "Malmö",
    "current": {
-    "ts": "2026-12-10T18:00:00+01:00",
-    "eur_mwh": 224.338,
-    "ore_kwh": 252.93,
+    "ts": "2026-12-11T06:00:00+01:00",
+    "eur_mwh": 170.843,
+    "ore_kwh": 192.617,
     "source": "official"
    },
    "hours": [
-    {
-     "ts": "2026-12-10T00:00:00+01:00",
-     "eur_mwh": 184.865,
-     "ore_kwh": 208.426,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T01:00:00+01:00",
-     "eur_mwh": 170.08,
-     "ore_kwh": 191.757,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T02:00:00+01:00",
-     "eur_mwh": 160.917,
-     "ore_kwh": 181.426,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T03:00:00+01:00",
-     "eur_mwh": 146.407,
-     "ore_kwh": 165.067,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T04:00:00+01:00",
-     "eur_mwh": 146.292,
-     "ore_kwh": 164.937,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T05:00:00+01:00",
-     "eur_mwh": 154.847,
-     "ore_kwh": 174.582,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T06:00:00+01:00",
-     "eur_mwh": 171.838,
-     "ore_kwh": 193.739,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T07:00:00+01:00",
-     "eur_mwh": 210.887,
-     "ore_kwh": 237.765,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T08:00:00+01:00",
-     "eur_mwh": 229.37,
-     "ore_kwh": 258.603,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T09:00:00+01:00",
-     "eur_mwh": 236.06,
-     "ore_kwh": 266.146,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T10:00:00+01:00",
-     "eur_mwh": 220.165,
-     "ore_kwh": 248.225,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T11:00:00+01:00",
-     "eur_mwh": 215.64,
-     "ore_kwh": 243.123,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T12:00:00+01:00",
-     "eur_mwh": 209.79,
-     "ore_kwh": 236.528,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T13:00:00+01:00",
-     "eur_mwh": 204.597,
-     "ore_kwh": 230.673,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T14:00:00+01:00",
-     "eur_mwh": 201.577,
-     "ore_kwh": 227.268,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T15:00:00+01:00",
-     "eur_mwh": 204.782,
-     "ore_kwh": 230.881,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T16:00:00+01:00",
-     "eur_mwh": 219.455,
-     "ore_kwh": 247.425,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T17:00:00+01:00",
-     "eur_mwh": 226.295,
-     "ore_kwh": 255.136,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T18:00:00+01:00",
-     "eur_mwh": 224.338,
-     "ore_kwh": 252.93,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T19:00:00+01:00",
-     "eur_mwh": 210.77,
-     "ore_kwh": 237.633,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T20:00:00+01:00",
-     "eur_mwh": 199.72,
-     "ore_kwh": 225.174,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T21:00:00+01:00",
-     "eur_mwh": 189.477,
-     "ore_kwh": 213.626,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T22:00:00+01:00",
-     "eur_mwh": 173.92,
-     "ore_kwh": 196.086,
-     "source": "official"
-    },
-    {
-     "ts": "2026-12-10T23:00:00+01:00",
-     "eur_mwh": 166.44,
-     "ore_kwh": 187.653,
-     "source": "official"
-    },
     {
      "ts": "2026-12-11T00:00:00+01:00",
      "eur_mwh": 169.188,
@@ -1433,60 +1073,120 @@
     },
     {
      "ts": "2026-12-12T00:00:00+01:00",
-     "eur_mwh": 125.343,
-     "ore_kwh": 141.318,
+     "eur_mwh": 151.921,
+     "ore_kwh": 171.283,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T01:00:00+01:00",
-     "eur_mwh": 146.576,
-     "ore_kwh": 165.257,
+     "eur_mwh": 148.204,
+     "ore_kwh": 167.093,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T02:00:00+01:00",
-     "eur_mwh": 140.092,
-     "ore_kwh": 157.947,
+     "eur_mwh": 142.786,
+     "ore_kwh": 160.984,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T03:00:00+01:00",
-     "eur_mwh": 129.494,
-     "ore_kwh": 145.998,
+     "eur_mwh": 137.588,
+     "ore_kwh": 155.124,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T04:00:00+01:00",
-     "eur_mwh": 134.592,
-     "ore_kwh": 151.746,
+     "eur_mwh": 136.221,
+     "ore_kwh": 153.582,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T05:00:00+01:00",
-     "eur_mwh": 140.032,
-     "ore_kwh": 157.879,
+     "eur_mwh": 136.111,
+     "ore_kwh": 153.458,
      "source": "forecast"
     },
     {
      "ts": "2026-12-12T06:00:00+01:00",
-     "eur_mwh": 156.375,
-     "ore_kwh": 176.305,
+     "eur_mwh": 152.915,
+     "ore_kwh": 172.404,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T07:00:00+01:00",
+     "eur_mwh": 191.036,
+     "ore_kwh": 215.384,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T08:00:00+01:00",
+     "eur_mwh": 169.115,
+     "ore_kwh": 190.669,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T09:00:00+01:00",
+     "eur_mwh": 181.052,
+     "ore_kwh": 204.127,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T10:00:00+01:00",
+     "eur_mwh": 213.932,
+     "ore_kwh": 241.198,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T11:00:00+01:00",
+     "eur_mwh": 213.532,
+     "ore_kwh": 240.747,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T12:00:00+01:00",
+     "eur_mwh": 189.322,
+     "ore_kwh": 213.451,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T13:00:00+01:00",
+     "eur_mwh": 173.674,
+     "ore_kwh": 195.809,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T14:00:00+01:00",
+     "eur_mwh": 180.889,
+     "ore_kwh": 203.943,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T15:00:00+01:00",
+     "eur_mwh": 167.327,
+     "ore_kwh": 188.653,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T16:00:00+01:00",
+     "eur_mwh": 205.838,
+     "ore_kwh": 232.072,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T17:00:00+01:00",
+     "eur_mwh": 201.612,
+     "ore_kwh": 227.307,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-12T18:00:00+01:00",
+     "eur_mwh": 199.839,
+     "ore_kwh": 225.308,
      "source": "forecast"
     }
    ],
    "spark": [
-    210.77,
-    199.72,
-    189.477,
-    173.92,
-    166.44,
-    169.188,
-    165.968,
-    157.923,
-    151.885,
-    149.995,
-    151.377,
-    170.843,
     206.817,
     217.92,
     214.61,
@@ -1498,7 +1198,19 @@
     187.222,
     205.635,
     216.62,
-    216.648
+    216.648,
+    213.575,
+    208.293,
+    206.642,
+    210.363,
+    195.458,
+    151.921,
+    148.204,
+    142.786,
+    137.588,
+    136.221,
+    136.111,
+    152.915
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -1508,7 +1220,7 @@
  "accuracy_snapshot": {
   "SE1": {
    "0-24h": {
-    "seasonal_naive": 33.406,
+    "seasonal_naive": 33.493,
     "weather_scaled": 60.571,
     "shrunk_scaled": 53.759,
     "recency_scaled": 32.815,
@@ -1523,7 +1235,7 @@
     "v2_v3_blend": 23.369
    },
    "24-48h": {
-    "seasonal_naive": 39.098,
+    "seasonal_naive": 39.173,
     "weather_scaled": 61.877,
     "shrunk_scaled": 56.328,
     "recency_scaled": 42.763,
@@ -1538,7 +1250,7 @@
     "v2_v3_blend": 30.425
    },
    "48-72h": {
-    "seasonal_naive": 38.543,
+    "seasonal_naive": 38.634,
     "weather_scaled": 61.502,
     "shrunk_scaled": 56.175,
     "recency_scaled": 53.914,
@@ -1553,7 +1265,7 @@
     "v2_v3_blend": 35.383
    },
    "72-96h": {
-    "seasonal_naive": 38.654,
+    "seasonal_naive": 38.73,
     "weather_scaled": 64.41,
     "shrunk_scaled": 58.627,
     "recency_scaled": 58.627,
@@ -1568,7 +1280,7 @@
     "v2_v3_blend": 37.371
    },
    "96-120h": {
-    "seasonal_naive": 38.604,
+    "seasonal_naive": 38.695,
     "weather_scaled": 68.22,
     "shrunk_scaled": 62.336,
     "recency_scaled": 62.336,
@@ -1583,7 +1295,7 @@
     "v2_v3_blend": 40.458
    },
    "120-144h": {
-    "seasonal_naive": 38.556,
+    "seasonal_naive": 38.643,
     "weather_scaled": 70.505,
     "shrunk_scaled": 64.055,
     "recency_scaled": 64.055,
@@ -1598,7 +1310,7 @@
     "v2_v3_blend": 40.649
    },
    "144-168h": {
-    "seasonal_naive": 38.463,
+    "seasonal_naive": 38.555,
     "weather_scaled": 71.748,
     "shrunk_scaled": 63.991,
     "recency_scaled": 63.991,
@@ -1615,7 +1327,7 @@
   },
   "SE2": {
    "0-24h": {
-    "seasonal_naive": 38.899,
+    "seasonal_naive": 38.979,
     "weather_scaled": 55.871,
     "shrunk_scaled": 50.1,
     "recency_scaled": 35.751,
@@ -1630,7 +1342,7 @@
     "v2_v3_blend": 25.562
    },
    "24-48h": {
-    "seasonal_naive": 44.823,
+    "seasonal_naive": 44.898,
     "weather_scaled": 61.392,
     "shrunk_scaled": 55.372,
     "recency_scaled": 43.323,
@@ -1645,7 +1357,7 @@
     "v2_v3_blend": 33.101
    },
    "48-72h": {
-    "seasonal_naive": 44.269,
+    "seasonal_naive": 44.362,
     "weather_scaled": 64.015,
     "shrunk_scaled": 57.742,
     "recency_scaled": 55.664,
@@ -1660,7 +1372,7 @@
     "v2_v3_blend": 38.697
    },
    "72-96h": {
-    "seasonal_naive": 44.403,
+    "seasonal_naive": 44.479,
     "weather_scaled": 67.486,
     "shrunk_scaled": 60.948,
     "recency_scaled": 60.948,
@@ -1675,7 +1387,7 @@
     "v2_v3_blend": 41.232
    },
    "96-120h": {
-    "seasonal_naive": 44.352,
+    "seasonal_naive": 44.445,
     "weather_scaled": 72.033,
     "shrunk_scaled": 65.353,
     "recency_scaled": 65.353,
@@ -1690,7 +1402,7 @@
     "v2_v3_blend": 43.596
    },
    "120-144h": {
-    "seasonal_naive": 44.332,
+    "seasonal_naive": 44.421,
     "weather_scaled": 74.691,
     "shrunk_scaled": 67.476,
     "recency_scaled": 67.476,
@@ -1705,7 +1417,7 @@
     "v2_v3_blend": 43.222
    },
    "144-168h": {
-    "seasonal_naive": 44.284,
+    "seasonal_naive": 44.378,
     "weather_scaled": 75.908,
     "shrunk_scaled": 67.672,
     "recency_scaled": 67.672,
@@ -1722,7 +1434,7 @@
   },
   "SE3": {
    "0-24h": {
-    "seasonal_naive": 56.334,
+    "seasonal_naive": 56.592,
     "weather_scaled": 51.077,
     "shrunk_scaled": 46.351,
     "recency_scaled": 39.967,
@@ -1737,7 +1449,7 @@
     "v2_v3_blend": 36.534
    },
    "24-48h": {
-    "seasonal_naive": 63.368,
+    "seasonal_naive": 63.492,
     "weather_scaled": 54.498,
     "shrunk_scaled": 49.957,
     "recency_scaled": 47.633,
@@ -1752,7 +1464,7 @@
     "v2_v3_blend": 45.763
    },
    "48-72h": {
-    "seasonal_naive": 63.747,
+    "seasonal_naive": 63.889,
     "weather_scaled": 54.048,
     "shrunk_scaled": 49.173,
     "recency_scaled": 48.852,
@@ -1767,7 +1479,7 @@
     "v2_v3_blend": 49.011
    },
    "72-96h": {
-    "seasonal_naive": 63.887,
+    "seasonal_naive": 64.023,
     "weather_scaled": 54.47,
     "shrunk_scaled": 49.594,
     "recency_scaled": 49.594,
@@ -1782,7 +1494,7 @@
     "v2_v3_blend": 49.537
    },
    "96-120h": {
-    "seasonal_naive": 63.831,
+    "seasonal_naive": 63.969,
     "weather_scaled": 56.435,
     "shrunk_scaled": 51.925,
     "recency_scaled": 51.925,
@@ -1797,7 +1509,7 @@
     "v2_v3_blend": 48.289
    },
    "120-144h": {
-    "seasonal_naive": 63.828,
+    "seasonal_naive": 63.968,
     "weather_scaled": 60.198,
     "shrunk_scaled": 56.042,
     "recency_scaled": 56.042,
@@ -1812,7 +1524,7 @@
     "v2_v3_blend": 52.526
    },
    "144-168h": {
-    "seasonal_naive": 63.804,
+    "seasonal_naive": 63.945,
     "weather_scaled": 59.018,
     "shrunk_scaled": 54.865,
     "recency_scaled": 54.865,
@@ -1829,7 +1541,7 @@
   },
   "SE4": {
    "0-24h": {
-    "seasonal_naive": 79.934,
+    "seasonal_naive": 80.402,
     "weather_scaled": 57.397,
     "shrunk_scaled": 53.254,
     "recency_scaled": 46.429,
@@ -1844,7 +1556,7 @@
     "v2_v3_blend": 42.683
    },
    "24-48h": {
-    "seasonal_naive": 87.617,
+    "seasonal_naive": 87.821,
     "weather_scaled": 69.812,
     "shrunk_scaled": 63.872,
     "recency_scaled": 61.877,
@@ -1859,7 +1571,7 @@
     "v2_v3_blend": 57.397
    },
    "48-72h": {
-    "seasonal_naive": 88.498,
+    "seasonal_naive": 88.725,
     "weather_scaled": 71.337,
     "shrunk_scaled": 64.331,
     "recency_scaled": 62.859,
@@ -1874,7 +1586,7 @@
     "v2_v3_blend": 70.003
    },
    "72-96h": {
-    "seasonal_naive": 88.627,
+    "seasonal_naive": 88.846,
     "weather_scaled": 67.401,
     "shrunk_scaled": 60.748,
     "recency_scaled": 60.748,
@@ -1889,7 +1601,7 @@
     "v2_v3_blend": 70.717
    },
    "96-120h": {
-    "seasonal_naive": 88.417,
+    "seasonal_naive": 88.639,
     "weather_scaled": 69.387,
     "shrunk_scaled": 64.088,
     "recency_scaled": 64.088,
@@ -1904,7 +1616,7 @@
     "v2_v3_blend": 69.398
    },
    "120-144h": {
-    "seasonal_naive": 88.439,
+    "seasonal_naive": 88.662,
     "weather_scaled": 80.126,
     "shrunk_scaled": 75.919,
     "recency_scaled": 75.919,
@@ -1919,7 +1631,7 @@
     "v2_v3_blend": 74.206
    },
    "144-168h": {
-    "seasonal_naive": 88.399,
+    "seasonal_naive": 88.624,
     "weather_scaled": 81.051,
     "shrunk_scaled": 77.364,
     "recency_scaled": 77.364,
@@ -1938,24 +1650,12 @@
  "accuracy_window_days": 90,
  "sources": {
   "entsoe_prices": {
-   "ok": false,
-   "rows": 0,
-   "error": "SE1: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A44P&out_Domain=10Y1001A1001A44P&periodStart=202612062300&periodEnd=202612112300&secu; SE2: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A45N&out_Domain=10Y1001A1001A45N&periodStart=202612062300&periodEnd=202612112300&secu; SE3: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A46L&out_Domain=10Y1001A1001A46L&periodStart=202612062300&periodEnd=202612112300&secu; SE4: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A47J&out_Domain=10Y1001A1001A47J&periodStart=202612062300&periodEnd=202612112300&secu"
+   "ok": true,
+   "rows": 384
   },
   "entsoe_quarters": {
-   "ok": false,
-   "rows": 0,
-   "error": "SE1: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A44P&out_Domain=10Y1001A1001A44P&periodStart=202612062300&periodEnd=202612112300&secu; SE2: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A45N&out_Domain=10Y1001A1001A45N&periodStart=202612062300&periodEnd=202612112300&secu; SE3: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A46L&out_Domain=10Y1001A1001A46L&periodStart=202612062300&periodEnd=202612112300&secu; SE4: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A47J&out_Domain=10Y1001A1001A47J&periodStart=202612062300&periodEnd=202612112300&secu"
-  },
-  "elpriset_prices": {
    "ok": true,
-   "rows": 480,
-   "via": "elpriset"
-  },
-  "elpriset_quarters": {
-   "ok": true,
-   "rows": 1920,
-   "via": "elpriset"
+   "rows": 1536
   },
   "open_meteo": {
    "ok": true,
@@ -1964,8 +1664,7 @@
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "error": "SE1 load: HTTPError; SE1 generation: HTTPError; SE2 load: HTTPError; SE2 generation: HTTPError; SE3 load: HTTPError; SE3 generation: HTTPError; SE4 load: HTTPError; SE4 generation: HTTPError",
-   "cache_filled": 732
+   "rows": 288
   },
   "svk_text": {
    "ok": true,
@@ -1978,12 +1677,12 @@
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 1284
+   "messages": 1224
   },
   "fuels": {
    "ok": true,
-   "rows": 130,
-   "added": 0
+   "rows": 129,
+   "added": 1
   },
   "euronext_futures": {
    "ok": true,
@@ -1996,7 +1695,7 @@
   "longterm": {
    "ok": true,
    "default": "lt_damped",
-   "logged": 0
+   "logged": 48
   },
   "bess": {
    "ok": true,
@@ -2006,7 +1705,7 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-11T05:30:00Z",
+ "next_expected_update_utc": "2026-12-11T09:15:00Z",
  "models": [
   {
    "id": "seasonal_naive",
