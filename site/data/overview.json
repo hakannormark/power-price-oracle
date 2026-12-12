@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T13:33:23+01:00",
- "run_id": "20261212T1233Z",
+ "generated_at": "2026-12-12T18:03:29+01:00",
+ "run_id": "20261212T1703Z",
  "degraded": false,
  "demo": false,
  "unit": "EUR/MWh",
@@ -12,7 +12,7 @@
   "rate": 11.2785,
   "date": "2026-12-11",
   "source": "ECB",
-  "fetched_at": "2026-12-12T13:37:37+01:00",
+  "fetched_at": "2026-12-12T18:07:55+01:00",
   "stale": false
  },
  "title_sv": "Spotprognos",
@@ -24,9 +24,9 @@
    "zone": "SE1",
    "name": "Luleå",
    "current": {
-    "ts": "2026-12-12T13:00:00+01:00",
-    "eur_mwh": 49.03,
-    "ore_kwh": 55.298,
+    "ts": "2026-12-12T18:00:00+01:00",
+    "eur_mwh": 50.958,
+    "ore_kwh": 57.473,
     "source": "official"
    },
    "hours": [
@@ -329,14 +329,39 @@
      "eur_mwh": 54.113,
      "ore_kwh": 61.031,
      "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T02:00:00+01:00",
+     "eur_mwh": 54.149,
+     "ore_kwh": 61.072,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T03:00:00+01:00",
+     "eur_mwh": 53.609,
+     "ore_kwh": 60.463,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T04:00:00+01:00",
+     "eur_mwh": 53.751,
+     "ore_kwh": 60.623,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T05:00:00+01:00",
+     "eur_mwh": 57.585,
+     "ore_kwh": 64.947,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T06:00:00+01:00",
+     "eur_mwh": 70.129,
+     "ore_kwh": 79.095,
+     "source": "forecast"
     }
    ],
    "spark": [
-    50.27,
-    50.517,
-    50.62,
-    50.59,
-    50.958,
     50.185,
     47.172,
     48.663,
@@ -355,7 +380,12 @@
     96.055,
     94.8,
     90.115,
-    100.058
+    100.058,
+    102.323,
+    119.12,
+    126.078,
+    123.585,
+    129.945
    ],
    "regime": "cold_tight",
    "regime_label_sv": "Kallt och ansträngt",
@@ -365,9 +395,9 @@
    "zone": "SE2",
    "name": "Sundsvall",
    "current": {
-    "ts": "2026-12-12T13:00:00+01:00",
-    "eur_mwh": 50.465,
-    "ore_kwh": 56.917,
+    "ts": "2026-12-12T18:00:00+01:00",
+    "eur_mwh": 56.432,
+    "ore_kwh": 63.647,
     "source": "official"
    },
    "hours": [
@@ -670,14 +700,39 @@
      "eur_mwh": 48.884,
      "ore_kwh": 55.134,
      "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T02:00:00+01:00",
+     "eur_mwh": 48.849,
+     "ore_kwh": 55.094,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T03:00:00+01:00",
+     "eur_mwh": 48.355,
+     "ore_kwh": 54.537,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T04:00:00+01:00",
+     "eur_mwh": 57.514,
+     "ore_kwh": 64.867,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T05:00:00+01:00",
+     "eur_mwh": 68.498,
+     "ore_kwh": 77.255,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T06:00:00+01:00",
+     "eur_mwh": 71.457,
+     "ore_kwh": 80.593,
+     "source": "forecast"
     }
    ],
    "spark": [
-    51.453,
-    53.195,
-    53.52,
-    55.983,
-    56.432,
     54.413,
     48.288,
     53.265,
@@ -696,7 +751,12 @@
     111.933,
     110.207,
     102.72,
-    112.633
+    112.633,
+    113.662,
+    129.558,
+    138.755,
+    140.37,
+    143.805
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -706,9 +766,9 @@
    "zone": "SE3",
    "name": "Stockholm",
    "current": {
-    "ts": "2026-12-12T13:00:00+01:00",
-    "eur_mwh": 122.315,
-    "ore_kwh": 137.953,
+    "ts": "2026-12-12T18:00:00+01:00",
+    "eur_mwh": 142.577,
+    "ore_kwh": 160.805,
     "source": "official"
    },
    "hours": [
@@ -1011,14 +1071,39 @@
      "eur_mwh": 149.656,
      "ore_kwh": 168.79,
      "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T02:00:00+01:00",
+     "eur_mwh": 146.17,
+     "ore_kwh": 164.858,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T03:00:00+01:00",
+     "eur_mwh": 141.411,
+     "ore_kwh": 159.49,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T04:00:00+01:00",
+     "eur_mwh": 140.258,
+     "ore_kwh": 158.19,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T05:00:00+01:00",
+     "eur_mwh": 150.862,
+     "ore_kwh": 170.15,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T06:00:00+01:00",
+     "eur_mwh": 159.629,
+     "ore_kwh": 180.038,
+     "source": "forecast"
     }
    ],
    "spark": [
-    130.868,
-    137.17,
-    141.312,
-    142.485,
-    142.577,
     136.188,
     126.135,
     125.242,
@@ -1037,7 +1122,12 @@
     144.373,
     144.7,
     148.743,
-    155.545
+    155.545,
+    159.308,
+    167.405,
+    173.005,
+    179.92,
+    181.963
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -1047,9 +1137,9 @@
    "zone": "SE4",
    "name": "Malmö",
    "current": {
-    "ts": "2026-12-12T13:00:00+01:00",
-    "eur_mwh": 177.457,
-    "ore_kwh": 200.145,
+    "ts": "2026-12-12T18:00:00+01:00",
+    "eur_mwh": 212.413,
+    "ore_kwh": 239.57,
     "source": "official"
    },
    "hours": [
@@ -1352,14 +1442,39 @@
      "eur_mwh": 203.226,
      "ore_kwh": 229.208,
      "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T02:00:00+01:00",
+     "eur_mwh": 198.865,
+     "ore_kwh": 224.29,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T03:00:00+01:00",
+     "eur_mwh": 208.013,
+     "ore_kwh": 234.607,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T04:00:00+01:00",
+     "eur_mwh": 204.47,
+     "ore_kwh": 230.611,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T05:00:00+01:00",
+     "eur_mwh": 210.209,
+     "ore_kwh": 237.084,
+     "source": "forecast"
+    },
+    {
+     "ts": "2026-12-14T06:00:00+01:00",
+     "eur_mwh": 202.818,
+     "ore_kwh": 228.748,
+     "source": "forecast"
     }
    ],
    "spark": [
-    193.475,
-    204.84,
-    213.015,
-    213.35,
-    212.413,
     199.912,
     185.338,
     178.765,
@@ -1378,7 +1493,12 @@
     169.015,
     171.382,
     185.768,
-    190.2
+    190.2,
+    197.025,
+    198.485,
+    201.955,
+    214.938,
+    215.17
    ],
    "regime": "outage_tight",
    "regime_label_sv": "Bortfall i systemet",
@@ -1403,7 +1523,7 @@
     "v2_v3_blend": 23.673
    },
    "24-48h": {
-    "seasonal_naive": 39.921,
+    "seasonal_naive": 39.982,
     "weather_scaled": 61.785,
     "shrunk_scaled": 56.594,
     "recency_scaled": 43.34,
@@ -1418,7 +1538,7 @@
     "v2_v3_blend": 31.054
    },
    "48-72h": {
-    "seasonal_naive": 39.409,
+    "seasonal_naive": 39.476,
     "weather_scaled": 61.764,
     "shrunk_scaled": 56.8,
     "recency_scaled": 54.466,
@@ -1433,7 +1553,7 @@
     "v2_v3_blend": 36.5
    },
    "72-96h": {
-    "seasonal_naive": 39.47,
+    "seasonal_naive": 39.533,
     "weather_scaled": 64.431,
     "shrunk_scaled": 59.079,
     "recency_scaled": 59.079,
@@ -1448,7 +1568,7 @@
     "v2_v3_blend": 38.558
    },
    "96-120h": {
-    "seasonal_naive": 39.425,
+    "seasonal_naive": 39.475,
     "weather_scaled": 67.853,
     "shrunk_scaled": 62.436,
     "recency_scaled": 62.436,
@@ -1463,7 +1583,7 @@
     "v2_v3_blend": 41.459
    },
    "120-144h": {
-    "seasonal_naive": 39.392,
+    "seasonal_naive": 39.439,
     "weather_scaled": 69.766,
     "shrunk_scaled": 63.849,
     "recency_scaled": 63.849,
@@ -1478,7 +1598,7 @@
     "v2_v3_blend": 41.239
    },
    "144-168h": {
-    "seasonal_naive": 39.297,
+    "seasonal_naive": 39.348,
     "weather_scaled": 70.792,
     "shrunk_scaled": 63.731,
     "recency_scaled": 63.731,
@@ -1510,7 +1630,7 @@
     "v2_v3_blend": 25.92
    },
    "24-48h": {
-    "seasonal_naive": 45.743,
+    "seasonal_naive": 45.809,
     "weather_scaled": 62.067,
     "shrunk_scaled": 56.434,
     "recency_scaled": 44.366,
@@ -1525,7 +1645,7 @@
     "v2_v3_blend": 33.834
    },
    "48-72h": {
-    "seasonal_naive": 45.241,
+    "seasonal_naive": 45.314,
     "weather_scaled": 64.808,
     "shrunk_scaled": 58.971,
     "recency_scaled": 56.691,
@@ -1540,7 +1660,7 @@
     "v2_v3_blend": 40.062
    },
    "72-96h": {
-    "seasonal_naive": 45.318,
+    "seasonal_naive": 45.387,
     "weather_scaled": 67.974,
     "shrunk_scaled": 61.918,
     "recency_scaled": 61.918,
@@ -1555,7 +1675,7 @@
     "v2_v3_blend": 42.693
    },
    "96-120h": {
-    "seasonal_naive": 45.268,
+    "seasonal_naive": 45.323,
     "weather_scaled": 72.078,
     "shrunk_scaled": 65.92,
     "recency_scaled": 65.92,
@@ -1570,7 +1690,7 @@
     "v2_v3_blend": 44.902
    },
    "120-144h": {
-    "seasonal_naive": 45.268,
+    "seasonal_naive": 45.319,
     "weather_scaled": 74.44,
     "shrunk_scaled": 67.83,
     "recency_scaled": 67.83,
@@ -1585,7 +1705,7 @@
     "v2_v3_blend": 44.088
    },
    "144-168h": {
-    "seasonal_naive": 45.217,
+    "seasonal_naive": 45.272,
     "weather_scaled": 75.464,
     "shrunk_scaled": 67.962,
     "recency_scaled": 67.962,
@@ -1617,7 +1737,7 @@
     "v2_v3_blend": 34.82
    },
    "24-48h": {
-    "seasonal_naive": 62.891,
+    "seasonal_naive": 62.91,
     "weather_scaled": 51.86,
     "shrunk_scaled": 46.947,
     "recency_scaled": 45.212,
@@ -1632,7 +1752,7 @@
     "v2_v3_blend": 43.868
    },
    "48-72h": {
-    "seasonal_naive": 63.243,
+    "seasonal_naive": 63.266,
     "weather_scaled": 51.113,
     "shrunk_scaled": 45.927,
     "recency_scaled": 45.786,
@@ -1647,7 +1767,7 @@
     "v2_v3_blend": 47.032
    },
    "72-96h": {
-    "seasonal_naive": 63.345,
+    "seasonal_naive": 63.363,
     "weather_scaled": 51.221,
     "shrunk_scaled": 46.06,
     "recency_scaled": 46.06,
@@ -1662,7 +1782,7 @@
     "v2_v3_blend": 47.613
    },
    "96-120h": {
-    "seasonal_naive": 63.269,
+    "seasonal_naive": 63.286,
     "weather_scaled": 53.122,
     "shrunk_scaled": 48.18,
     "recency_scaled": 48.18,
@@ -1677,7 +1797,7 @@
     "v2_v3_blend": 46.302
    },
    "120-144h": {
-    "seasonal_naive": 63.284,
+    "seasonal_naive": 63.299,
     "weather_scaled": 57.057,
     "shrunk_scaled": 52.461,
     "recency_scaled": 52.461,
@@ -1692,7 +1812,7 @@
     "v2_v3_blend": 50.603
    },
    "144-168h": {
-    "seasonal_naive": 63.254,
+    "seasonal_naive": 63.272,
     "weather_scaled": 56.544,
     "shrunk_scaled": 51.766,
     "recency_scaled": 51.766,
@@ -1724,7 +1844,7 @@
     "v2_v3_blend": 41.644
    },
    "24-48h": {
-    "seasonal_naive": 88.189,
+    "seasonal_naive": 88.19,
     "weather_scaled": 73.145,
     "shrunk_scaled": 64.916,
     "recency_scaled": 60.875,
@@ -1739,7 +1859,7 @@
     "v2_v3_blend": 55.868
    },
    "48-72h": {
-    "seasonal_naive": 89.048,
+    "seasonal_naive": 89.051,
     "weather_scaled": 73.223,
     "shrunk_scaled": 64.233,
     "recency_scaled": 62.265,
@@ -1754,7 +1874,7 @@
     "v2_v3_blend": 68.569
    },
    "72-96h": {
-    "seasonal_naive": 89.13,
+    "seasonal_naive": 89.127,
     "weather_scaled": 69.979,
     "shrunk_scaled": 61.182,
     "recency_scaled": 61.182,
@@ -1769,7 +1889,7 @@
     "v2_v3_blend": 70.008
    },
    "96-120h": {
-    "seasonal_naive": 88.899,
+    "seasonal_naive": 88.901,
     "weather_scaled": 72.331,
     "shrunk_scaled": 64.542,
     "recency_scaled": 64.542,
@@ -1784,7 +1904,7 @@
     "v2_v3_blend": 68.454
    },
    "120-144h": {
-    "seasonal_naive": 88.944,
+    "seasonal_naive": 88.946,
     "weather_scaled": 81.534,
     "shrunk_scaled": 74.57,
     "recency_scaled": 74.57,
@@ -1799,7 +1919,7 @@
     "v2_v3_blend": 72.334
    },
    "144-168h": {
-    "seasonal_naive": 88.904,
+    "seasonal_naive": 88.906,
     "weather_scaled": 83.213,
     "shrunk_scaled": 76.543,
     "recency_scaled": 76.543,
@@ -1845,7 +1965,7 @@
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 1229
+   "messages": 1231
   },
   "fuels": {
    "ok": true,
@@ -1873,7 +1993,7 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-12T17:00:00Z",
+ "next_expected_update_utc": "2026-12-13T05:30:00Z",
  "models": [
   {
    "id": "seasonal_naive",
