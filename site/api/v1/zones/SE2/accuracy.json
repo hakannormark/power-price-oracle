@@ -1,9 +1,9 @@
 {
  "zone": "SE2",
  "zone_name": "Sundsvall",
- "generated_at": "2026-12-12T18:03:29+01:00",
+ "generated_at": "2026-12-13T06:33:22+01:00",
  "window_days": 90,
- "scored_from": "2026-09-13T19:00:00+02:00",
+ "scored_from": "2026-09-14T07:00:00+02:00",
  "scored_to": "2026-12-13T23:00:00+01:00",
  "unit": "EUR/MWh",
  "min_samples": 24,
@@ -36,78 +36,78 @@
  "metrics": {
   "seasonal_naive": {
    "0-24h": {
-    "n": 1638,
-    "mae": 39.701,
-    "rmse": 59.342,
-    "bias": -1.58,
-    "coverage80": 0.607,
-    "mape": 146.232,
+    "n": 1624,
+    "mae": 39.96,
+    "rmse": 59.589,
+    "bias": -1.606,
+    "coverage80": 0.603,
+    "mape": 147.417,
     "p50_corr": 0.015,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "24-48h": {
-    "n": 7379,
-    "mae": 45.809,
-    "rmse": 68.797,
-    "bias": -1.254,
-    "coverage80": 0.624,
-    "mape": 170.375,
+    "n": 7341,
+    "mae": 45.995,
+    "rmse": 68.971,
+    "bias": -1.279,
+    "coverage80": 0.622,
+    "mape": 171.181,
     "p50_corr": 0.035,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "48-72h": {
-    "n": 8756,
-    "mae": 45.314,
-    "rmse": 68.091,
-    "bias": -1.312,
-    "coverage80": 0.625,
-    "mape": 169.053,
+    "n": 8708,
+    "mae": 45.51,
+    "rmse": 68.274,
+    "bias": -1.347,
+    "coverage80": 0.623,
+    "mape": 169.887,
     "p50_corr": 0.032,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "72-96h": {
-    "n": 8747,
-    "mae": 45.387,
-    "rmse": 68.156,
-    "bias": -1.304,
-    "coverage80": 0.622,
-    "mape": 169.6,
-    "p50_corr": 0.032,
+    "n": 8709,
+    "mae": 45.542,
+    "rmse": 68.301,
+    "bias": -1.332,
+    "coverage80": 0.621,
+    "mape": 170.264,
+    "p50_corr": 0.031,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "96-120h": {
-    "n": 8728,
-    "mae": 45.323,
-    "rmse": 68.106,
-    "bias": -1.128,
-    "coverage80": 0.626,
-    "mape": 169.901,
+    "n": 8691,
+    "mae": 45.474,
+    "rmse": 68.247,
+    "bias": -1.155,
+    "coverage80": 0.624,
+    "mape": 170.549,
     "p50_corr": 0.032,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "120-144h": {
-    "n": 8700,
-    "mae": 45.319,
-    "rmse": 68.111,
-    "bias": -1.07,
-    "coverage80": 0.628,
-    "mape": 170.135,
+    "n": 8667,
+    "mae": 45.454,
+    "rmse": 68.237,
+    "bias": -1.091,
+    "coverage80": 0.627,
+    "mape": 170.715,
     "p50_corr": 0.033,
     "enough_data": true,
     "skill_vs_naive": 0.0
    },
    "144-168h": {
-    "n": 8677,
-    "mae": 45.272,
-    "rmse": 68.074,
-    "bias": -1.116,
-    "coverage80": 0.629,
-    "mape": 169.999,
+    "n": 8640,
+    "mae": 45.424,
+    "rmse": 68.216,
+    "bias": -1.143,
+    "coverage80": 0.627,
+    "mape": 170.655,
     "p50_corr": 0.034,
     "enough_data": true,
     "skill_vs_naive": 0.0
@@ -1064,7 +1064,7 @@
  },
  "table": {
   "0-24h": {
-   "seasonal_naive": 39.701,
+   "seasonal_naive": 39.96,
    "weather_scaled": 55.903,
    "shrunk_scaled": 50.513,
    "recency_scaled": 36.148,
@@ -1079,7 +1079,7 @@
    "v2_v3_blend": 25.92
   },
   "24-48h": {
-   "seasonal_naive": 45.809,
+   "seasonal_naive": 45.995,
    "weather_scaled": 62.067,
    "shrunk_scaled": 56.434,
    "recency_scaled": 44.366,
@@ -1094,7 +1094,7 @@
    "v2_v3_blend": 33.834
   },
   "48-72h": {
-   "seasonal_naive": 45.314,
+   "seasonal_naive": 45.51,
    "weather_scaled": 64.808,
    "shrunk_scaled": 58.971,
    "recency_scaled": 56.691,
@@ -1109,7 +1109,7 @@
    "v2_v3_blend": 40.062
   },
   "72-96h": {
-   "seasonal_naive": 45.387,
+   "seasonal_naive": 45.542,
    "weather_scaled": 67.974,
    "shrunk_scaled": 61.918,
    "recency_scaled": 61.918,
@@ -1124,7 +1124,7 @@
    "v2_v3_blend": 42.693
   },
   "96-120h": {
-   "seasonal_naive": 45.323,
+   "seasonal_naive": 45.474,
    "weather_scaled": 72.078,
    "shrunk_scaled": 65.92,
    "recency_scaled": 65.92,
@@ -1139,7 +1139,7 @@
    "v2_v3_blend": 44.902
   },
   "120-144h": {
-   "seasonal_naive": 45.319,
+   "seasonal_naive": 45.454,
    "weather_scaled": 74.44,
    "shrunk_scaled": 67.83,
    "recency_scaled": 67.83,
@@ -1154,7 +1154,7 @@
    "v2_v3_blend": 44.088
   },
   "144-168h": {
-   "seasonal_naive": 45.272,
+   "seasonal_naive": 45.424,
    "weather_scaled": 75.464,
    "shrunk_scaled": 67.962,
    "recency_scaled": 67.962,
@@ -1170,10 +1170,10 @@
   }
  },
  "comparable": {
-  "hours": 4004,
+  "hours": 3976,
   "table": {
    "0-24h": {
-    "seasonal_naive": 39.701,
+    "seasonal_naive": 39.96,
     "weather_scaled": 66.365,
     "shrunk_scaled": 59.486,
     "recency_scaled": 40.293,
@@ -1188,7 +1188,7 @@
     "v2_v3_blend": 25.367
    },
    "24-48h": {
-    "seasonal_naive": 42.456,
+    "seasonal_naive": 42.687,
     "weather_scaled": 71.22,
     "shrunk_scaled": 63.918,
     "recency_scaled": 49.735,
@@ -1203,7 +1203,7 @@
     "v2_v3_blend": 30.759
    },
    "48-72h": {
-    "seasonal_naive": 42.429,
+    "seasonal_naive": 42.66,
     "weather_scaled": 72.632,
     "shrunk_scaled": 64.962,
     "recency_scaled": 64.962,
@@ -1218,7 +1218,7 @@
     "v2_v3_blend": 37.743
    },
    "72-96h": {
-    "seasonal_naive": 42.509,
+    "seasonal_naive": 42.683,
     "weather_scaled": 72.439,
     "shrunk_scaled": 64.737,
     "recency_scaled": 64.737,
@@ -1233,7 +1233,7 @@
     "v2_v3_blend": 37.724
    },
    "96-120h": {
-    "seasonal_naive": 42.489,
+    "seasonal_naive": 42.663,
     "weather_scaled": 74.526,
     "shrunk_scaled": 66.627,
     "recency_scaled": 66.627,
@@ -1248,7 +1248,7 @@
     "v2_v3_blend": 40.094
    },
    "120-144h": {
-    "seasonal_naive": 42.522,
+    "seasonal_naive": 42.697,
     "weather_scaled": 75.012,
     "shrunk_scaled": 67.051,
     "recency_scaled": 67.051,
@@ -1263,7 +1263,7 @@
     "v2_v3_blend": 39.272
    },
    "144-168h": {
-    "seasonal_naive": 42.511,
+    "seasonal_naive": 42.686,
     "weather_scaled": 72.137,
     "shrunk_scaled": 63.438,
     "recency_scaled": 63.438,
