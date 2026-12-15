@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:10:58+01:00",
+ "generated_at": "2026-12-15T06:39:58+01:00",
  "passed": 9,
  "total": 9,
  "checks": [
@@ -15,14 +15,14 @@
    "title": "Priserna stämmer med en oberoende källa",
    "method": "Lagrade timpriser jämförs med energy-charts.info (Fraunhofer ISE), som hämtar från ENTSO-E på egen väg.",
    "ok": true,
-   "detail": "Hela historiken jämförd 2026-10-07: 345 328 timmar, 0 avviker (före rättning: 3, alla i ett dygn i SE2 2022). Senaste löpande kontroll 2026-12-07: 4 420 timmar 2026-10-22–2026-12-06, 0 avviker."
+   "detail": "Hela historiken jämförd 2026-10-07: 345 328 timmar, 0 avviker (före rättning: 3, alla i ett dygn i SE2 2022). Senaste löpande kontroll 2026-12-14: 4 416 timmar 2026-10-29–2026-12-13, 0 avviker."
   },
   {
    "id": "site_prices",
    "title": "Sidorna visar de lagrade priserna",
    "method": "Priser på elområdessidorna jämförs med lagret, och öre/kWh med EUR/MWh gånger ECB-kursen.",
    "ok": true,
-   "detail": "408 visade timpriser jämförda med lagrade priser och växelkursen; 0 avviker."
+   "detail": "264 visade timpriser jämförda med lagrade priser och växelkursen; 0 avviker."
   },
   {
    "id": "forecast_bands",
