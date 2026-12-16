@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:13:55+01:00",
+ "generated_at": "2026-12-16T06:33:17+01:00",
  "unit": "EUR/MWh",
  "horizon_months": 3,
  "default_model": "lt_damped",
@@ -42,8 +42,8 @@
   "SE1": {
    "zone": "SE1",
    "name": "Luleå",
-   "recent_30d": 59.003,
-   "year_mean": 42.229,
+   "recent_30d": 60.759,
+   "year_mean": 42.353,
    "months": [
     {
      "month": "2027-01",
@@ -51,15 +51,15 @@
      "horizon": 1,
      "models": {
       "lt_persistence": {
-       "p50": 59.003
+       "p50": 60.759
       },
       "lt_damped": {
-       "p50": 47.136,
-       "p10": 17.916,
-       "p90": 68.826
+       "p50": 54.434,
+       "p10": 25.214,
+       "p90": 76.124
       },
       "lt_fundamental": {
-       "p50": 83.537
+       "p50": 87.927
       },
       "lt_market": {
        "p50": 57.75,
@@ -69,7 +69,7 @@
         "NSBM",
         "LLBM"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 130.0,
        "epad": -72.25
       }
@@ -88,15 +88,15 @@
      "horizon": 2,
      "models": {
       "lt_persistence": {
-       "p50": 59.003
+       "p50": 60.759
       },
       "lt_damped": {
-       "p50": 50.377,
-       "p10": 22.047,
-       "p90": 76.197
+       "p50": 57.675,
+       "p10": 29.345,
+       "p90": 83.495
       },
       "lt_fundamental": {
-       "p50": 84.783
+       "p50": 89.173
       },
       "lt_market": {
        "p50": 51.73,
@@ -106,7 +106,7 @@
         "NSBQ",
         "LLBQ"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 115.73,
        "epad": -64.0
       }
@@ -125,15 +125,15 @@
      "horizon": 3,
      "models": {
       "lt_persistence": {
-       "p50": 59.003
+       "p50": 60.759
       },
       "lt_damped": {
-       "p50": 41.971,
-       "p10": 11.391,
-       "p90": 65.751
+       "p50": 49.27,
+       "p10": 18.69,
+       "p90": 73.05
       },
       "lt_fundamental": {
-       "p50": 81.551
+       "p50": 85.941
       },
       "lt_market": {
        "p50": 51.73,
@@ -143,7 +143,7 @@
         "NSBQ",
         "LLBQ"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 115.73,
        "epad": -64.0
       }
@@ -158,11 +158,11 @@
     }
    ],
    "drivers_sv": [
-    "De senaste 30 dagarna kostade elen i SE1 i snitt 59,0 EUR/MWh, mot 42,2 det senaste året.",
-    "Terminsmarknaden prissätter januari 2027 till 57,8 EUR/MWh, 10,6 över vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
+    "De senaste 30 dagarna kostade elen i SE1 i snitt 60,8 EUR/MWh, mot 42,4 det senaste året.",
+    "Terminsmarknaden prissätter januari 2027 till 57,8 EUR/MWh, 3,3 över vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
     "Vattenmagasinen i hela Sverige ligger 3 % under det normala för årstiden. Mindre vatten brukar betyda högre pris framåt, eftersom vattenkraften då sparas.",
-    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 775 MW de senaste 30 dagarna.",
-    "Gas (TTF) kostar 70,4 EUR/MWh och en utsläppsrätt 76,4 EUR/ton. Ett gaskraftverk behöver då ungefär 169 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
+    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 739 MW de senaste 30 dagarna.",
+    "Gas (TTF) kostar 71,7 EUR/MWh och en utsläppsrätt 77,1 EUR/ton. Ett gaskraftverk behöver då ungefär 172 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
     "Säsongsprognosen för vädret i SE1, jämfört med det normala: januari +0,8 °C och +1 mm nederbörd; februari +0,1 °C och -1 mm nederbörd; mars -0,4 °C och -1 mm nederbörd. Den visas som bakgrund och ingår inte i modellen."
    ],
    "fundamental_coefficients": {
@@ -175,8 +175,8 @@
   "SE2": {
    "zone": "SE2",
    "name": "Sundsvall",
-   "recent_30d": 59.305,
-   "year_mean": 43.693,
+   "recent_30d": 61.353,
+   "year_mean": 43.842,
    "months": [
     {
      "month": "2027-01",
@@ -184,15 +184,15 @@
      "horizon": 1,
      "models": {
       "lt_persistence": {
-       "p50": 59.305
+       "p50": 61.353
       },
       "lt_damped": {
-       "p50": 47.786,
-       "p10": 19.806,
-       "p90": 73.116
+       "p50": 55.297,
+       "p10": 27.317,
+       "p90": 80.627
       },
       "lt_fundamental": {
-       "p50": 82.511
+       "p50": 86.823
       },
       "lt_market": {
        "p50": 56.5,
@@ -202,7 +202,7 @@
         "NSBM",
         "SUBM"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 130.0,
        "epad": -73.5
       }
@@ -221,15 +221,15 @@
      "horizon": 2,
      "models": {
       "lt_persistence": {
-       "p50": 59.305
+       "p50": 61.353
       },
       "lt_damped": {
-       "p50": 51.027,
-       "p10": 23.057,
-       "p90": 78.957
+       "p50": 58.538,
+       "p10": 30.568,
+       "p90": 86.468
       },
       "lt_fundamental": {
-       "p50": 83.607
+       "p50": 87.919
       },
       "lt_market": {
        "p50": 50.68,
@@ -239,7 +239,7 @@
         "NSBQ",
         "SUBQ"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 115.73,
        "epad": -65.05
       }
@@ -258,15 +258,15 @@
      "horizon": 3,
      "models": {
       "lt_persistence": {
-       "p50": 59.305
+       "p50": 61.353
       },
       "lt_damped": {
-       "p50": 42.622,
-       "p10": 11.332,
-       "p90": 66.412
+       "p50": 50.132,
+       "p10": 18.842,
+       "p90": 73.922
       },
       "lt_fundamental": {
-       "p50": 80.765
+       "p50": 85.077
       },
       "lt_market": {
        "p50": 50.68,
@@ -276,7 +276,7 @@
         "NSBQ",
         "SUBQ"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 115.73,
        "epad": -65.05
       }
@@ -291,11 +291,11 @@
     }
    ],
    "drivers_sv": [
-    "De senaste 30 dagarna kostade elen i SE2 i snitt 59,3 EUR/MWh, mot 43,7 det senaste året.",
-    "Terminsmarknaden prissätter januari 2027 till 56,5 EUR/MWh, 8,7 över vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
+    "De senaste 30 dagarna kostade elen i SE2 i snitt 61,4 EUR/MWh, mot 43,8 det senaste året.",
+    "Terminsmarknaden prissätter januari 2027 till 56,5 EUR/MWh, 1,2 över vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
     "Vattenmagasinen i hela Sverige ligger 3 % under det normala för årstiden. Mindre vatten brukar betyda högre pris framåt, eftersom vattenkraften då sparas.",
-    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 775 MW de senaste 30 dagarna.",
-    "Gas (TTF) kostar 70,4 EUR/MWh och en utsläppsrätt 76,4 EUR/ton. Ett gaskraftverk behöver då ungefär 169 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
+    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 739 MW de senaste 30 dagarna.",
+    "Gas (TTF) kostar 71,7 EUR/MWh och en utsläppsrätt 77,1 EUR/ton. Ett gaskraftverk behöver då ungefär 172 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
     "Säsongsprognosen för vädret i SE2, jämfört med det normala: januari +0,4 °C och +7 mm nederbörd; februari +0,1 °C och +4 mm nederbörd; mars -0,1 °C och +2 mm nederbörd. Den visas som bakgrund och ingår inte i modellen."
    ],
    "fundamental_coefficients": {
@@ -308,8 +308,8 @@
   "SE3": {
    "zone": "SE3",
    "name": "Stockholm",
-   "recent_30d": 164.345,
-   "year_mean": 80.896,
+   "recent_30d": 166.741,
+   "year_mean": 81.149,
    "months": [
     {
      "month": "2027-01",
@@ -317,15 +317,15 @@
      "horizon": 1,
      "models": {
       "lt_persistence": {
-       "p50": 164.345
+       "p50": 166.741
       },
       "lt_damped": {
-       "p50": 137.568,
-       "p10": 111.988,
-       "p90": 172.878
+       "p50": 144.13,
+       "p10": 118.55,
+       "p90": 179.44
       },
       "lt_fundamental": {
-       "p50": 132.811
+       "p50": 145.038
       },
       "lt_market": {
        "p50": 122.59,
@@ -335,7 +335,7 @@
         "NSBM",
         "STBM"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 130.0,
        "epad": -7.41
       }
@@ -354,15 +354,15 @@
      "horizon": 2,
      "models": {
       "lt_persistence": {
-       "p50": 164.345
+       "p50": 166.741
       },
       "lt_damped": {
-       "p50": 132.801,
-       "p10": 97.331,
-       "p90": 173.101
+       "p50": 139.363,
+       "p10": 103.893,
+       "p90": 179.663
       },
       "lt_fundamental": {
-       "p50": 123.315
+       "p50": 135.541
       },
       "lt_market": {
        "p50": 107.7,
@@ -372,7 +372,7 @@
         "NSBQ",
         "STBQ"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 115.73,
        "epad": -8.03
       }
@@ -391,15 +391,15 @@
      "horizon": 3,
      "models": {
       "lt_persistence": {
-       "p50": 164.345
+       "p50": 166.741
       },
       "lt_damped": {
-       "p50": 130.537,
-       "p10": 94.367,
-       "p90": 174.117
+       "p50": 137.099,
+       "p10": 100.929,
+       "p90": 180.679
       },
       "lt_fundamental": {
-       "p50": 118.805
+       "p50": 131.032
       },
       "lt_market": {
        "p50": 107.7,
@@ -409,7 +409,7 @@
         "NSBQ",
         "STBQ"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 115.73,
        "epad": -8.03
       }
@@ -424,11 +424,11 @@
     }
    ],
    "drivers_sv": [
-    "De senaste 30 dagarna kostade elen i SE3 i snitt 164,3 EUR/MWh, mot 80,9 det senaste året.",
-    "Terminsmarknaden prissätter januari 2027 till 122,6 EUR/MWh, 15,0 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
+    "De senaste 30 dagarna kostade elen i SE3 i snitt 166,7 EUR/MWh, mot 81,1 det senaste året.",
+    "Terminsmarknaden prissätter januari 2027 till 122,6 EUR/MWh, 21,5 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
     "Vattenmagasinen i hela Sverige ligger 3 % under det normala för årstiden. Mindre vatten brukar betyda högre pris framåt, eftersom vattenkraften då sparas.",
-    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 775 MW de senaste 30 dagarna.",
-    "Gas (TTF) kostar 70,4 EUR/MWh och en utsläppsrätt 76,4 EUR/ton. Ett gaskraftverk behöver då ungefär 169 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
+    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 739 MW de senaste 30 dagarna.",
+    "Gas (TTF) kostar 71,7 EUR/MWh och en utsläppsrätt 77,1 EUR/ton. Ett gaskraftverk behöver då ungefär 172 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
     "Säsongsprognosen för vädret i SE3, jämfört med det normala: januari +0,4 °C och +6 mm nederbörd; februari -0,2 °C och +5 mm nederbörd; mars -0,1 °C och +5 mm nederbörd. Den visas som bakgrund och ingår inte i modellen."
    ],
    "fundamental_coefficients": {
@@ -441,8 +441,8 @@
   "SE4": {
    "zone": "SE4",
    "name": "Malmö",
-   "recent_30d": 221.775,
-   "year_mean": 108.649,
+   "recent_30d": 224.08,
+   "year_mean": 108.947,
    "months": [
     {
      "month": "2027-01",
@@ -450,15 +450,15 @@
      "horizon": 1,
      "models": {
       "lt_persistence": {
-       "p50": 221.775
+       "p50": 224.08
       },
       "lt_damped": {
-       "p50": 179.491,
-       "p10": 150.591,
-       "p90": 225.041
+       "p50": 190.195,
+       "p10": 161.295,
+       "p90": 235.745
       },
       "lt_fundamental": {
-       "p50": 120.89
+       "p50": 142.344
       },
       "lt_market": {
        "p50": 145.55,
@@ -468,7 +468,7 @@
         "NSBM",
         "MABM"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 130.0,
        "epad": 15.55
       }
@@ -487,15 +487,15 @@
      "horizon": 2,
      "models": {
       "lt_persistence": {
-       "p50": 221.775
+       "p50": 224.08
       },
       "lt_damped": {
-       "p50": 175.985,
-       "p10": 143.625,
-       "p90": 216.345
+       "p50": 186.689,
+       "p10": 154.329,
+       "p90": 227.049
       },
       "lt_fundamental": {
-       "p50": 113.648
+       "p50": 135.103
       },
       "lt_market": {
        "p50": 131.96,
@@ -505,7 +505,7 @@
         "NSBQ",
         "MABQ"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 115.73,
        "epad": 16.23
       }
@@ -524,15 +524,15 @@
      "horizon": 3,
      "models": {
       "lt_persistence": {
-       "p50": 221.775
+       "p50": 224.08
       },
       "lt_damped": {
-       "p50": 174.009,
-       "p10": 138.919,
-       "p90": 218.429
+       "p50": 184.713,
+       "p10": 149.623,
+       "p90": 229.133
       },
       "lt_fundamental": {
-       "p50": 109.568
+       "p50": 131.023
       },
       "lt_market": {
        "p50": 131.96,
@@ -542,7 +542,7 @@
         "NSBQ",
         "MABQ"
        ],
-       "trade_date": "2026-12-15",
+       "trade_date": "2026-12-16",
        "system": 115.73,
        "epad": 16.23
       }
@@ -557,11 +557,11 @@
     }
    ],
    "drivers_sv": [
-    "De senaste 30 dagarna kostade elen i SE4 i snitt 221,8 EUR/MWh, mot 108,6 det senaste året.",
-    "Terminsmarknaden prissätter januari 2027 till 145,6 EUR/MWh, 33,9 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
+    "De senaste 30 dagarna kostade elen i SE4 i snitt 224,1 EUR/MWh, mot 108,9 det senaste året.",
+    "Terminsmarknaden prissätter januari 2027 till 145,6 EUR/MWh, 44,6 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
     "Vattenmagasinen i hela Sverige ligger 3 % under det normala för årstiden. Mindre vatten brukar betyda högre pris framåt, eftersom vattenkraften då sparas.",
-    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 775 MW de senaste 30 dagarna.",
-    "Gas (TTF) kostar 70,4 EUR/MWh och en utsläppsrätt 76,4 EUR/ton. Ett gaskraftverk behöver då ungefär 169 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
+    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 739 MW de senaste 30 dagarna.",
+    "Gas (TTF) kostar 71,7 EUR/MWh och en utsläppsrätt 77,1 EUR/ton. Ett gaskraftverk behöver då ungefär 172 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
     "Säsongsprognosen för vädret i SE4, jämfört med det normala: januari +0,5 °C och +9 mm nederbörd; februari +0,1 °C och +5 mm nederbörd; mars +0,3 °C och +10 mm nederbörd. Den visas som bakgrund och ingår inte i modellen."
    ],
    "fundamental_coefficients": {
@@ -574,14 +574,14 @@
  },
  "inputs": {
   "hydro_anomaly": -0.028,
-  "ttf_eur_mwh": 70.394,
-  "eua_eur_t": 76.375,
-  "gas_plant_cost_eur_mwh": 169.047,
+  "ttf_eur_mwh": 71.681,
+  "eua_eur_t": 77.07,
+  "gas_plant_cost_eur_mwh": 171.878,
   "damping": [
    0.75,
    0.3
   ],
-  "futures_trade_date": "2026-12-15"
+  "futures_trade_date": "2026-12-16"
  },
  "sources_sv": {
   "futures": "Euronext Nord Pool Power Futures, avräkningspris (fördröjd data)",
