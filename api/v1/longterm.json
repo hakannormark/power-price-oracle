@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:33:27+01:00",
+ "generated_at": "2026-12-17T18:04:04+01:00",
  "unit": "EUR/MWh",
  "horizon_months": 3,
  "default_model": "lt_damped",
@@ -59,10 +59,10 @@
        "p90": 77.083
       },
       "lt_fundamental": {
-       "p50": 84.218
+       "p50": 84.021
       },
       "lt_market": {
-       "p50": 56.3,
+       "p50": 56.88,
        "tenor": "month",
        "delivery": "Jan 2027",
        "contracts": [
@@ -70,8 +70,8 @@
         "LLBM"
        ],
        "trade_date": "2026-12-17",
-       "system": 126.08,
-       "epad": -69.78
+       "system": 128.0,
+       "epad": -71.12
       }
      },
      "last_year": 87.914,
@@ -96,10 +96,10 @@
        "p90": 84.454
       },
       "lt_fundamental": {
-       "p50": 85.464
+       "p50": 85.267
       },
       "lt_market": {
-       "p50": 50.48,
+       "p50": 51.48,
        "tenor": "quarter",
        "delivery": "Q1 2027",
        "contracts": [
@@ -107,8 +107,8 @@
         "LLBQ"
        ],
        "trade_date": "2026-12-17",
-       "system": 112.61,
-       "epad": -62.13
+       "system": 115.48,
+       "epad": -64.0
       }
      },
      "last_year": 92.923,
@@ -133,10 +133,10 @@
        "p90": 74.008
       },
       "lt_fundamental": {
-       "p50": 82.233
+       "p50": 82.036
       },
       "lt_market": {
-       "p50": 50.48,
+       "p50": 51.48,
        "tenor": "quarter",
        "delivery": "Q1 2027",
        "contracts": [
@@ -144,8 +144,8 @@
         "LLBQ"
        ],
        "trade_date": "2026-12-17",
-       "system": 112.61,
-       "epad": -62.13
+       "system": 115.48,
+       "epad": -64.0
       }
      },
      "last_year": 21.13,
@@ -159,9 +159,9 @@
    ],
    "drivers_sv": [
     "De senaste 30 dagarna kostade elen i SE1 i snitt 62,1 EUR/MWh, mot 42,5 det senaste året.",
-    "Terminsmarknaden prissätter januari 2027 till 56,3 EUR/MWh, 0,9 över vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
+    "Terminsmarknaden prissätter januari 2027 till 56,9 EUR/MWh, 1,5 över vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
     "Vattenmagasinen i hela Sverige ligger 2 % under det normala för årstiden. Mindre vatten brukar betyda högre pris framåt, eftersom vattenkraften då sparas.",
-    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 598 MW de senaste 30 dagarna.",
+    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 548 MW de senaste 30 dagarna.",
     "Gas (TTF) kostar 67,0 EUR/MWh och en utsläppsrätt 77,7 EUR/ton. Ett gaskraftverk behöver då ungefär 163 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
     "Säsongsprognosen för vädret i SE1, jämfört med det normala: januari +0,8 °C och +1 mm nederbörd; februari +0,1 °C och -1 mm nederbörd; mars -0,4 °C och -1 mm nederbörd. Den visas som bakgrund och ingår inte i modellen."
    ],
@@ -192,10 +192,10 @@
        "p90": 81.713
       },
       "lt_fundamental": {
-       "p50": 83.158
+       "p50": 82.993
       },
       "lt_market": {
-       "p50": 54.07,
+       "p50": 54.65,
        "tenor": "month",
        "delivery": "Jan 2027",
        "contracts": [
@@ -203,8 +203,8 @@
         "SUBM"
        ],
        "trade_date": "2026-12-17",
-       "system": 126.08,
-       "epad": -72.01
+       "system": 128.0,
+       "epad": -73.35
       }
      },
      "last_year": 88.14,
@@ -229,10 +229,10 @@
        "p90": 87.555
       },
       "lt_fundamental": {
-       "p50": 84.254
+       "p50": 84.089
       },
       "lt_market": {
-       "p50": 49.02,
+       "p50": 51.06,
        "tenor": "quarter",
        "delivery": "Q1 2027",
        "contracts": [
@@ -240,8 +240,8 @@
         "SUBQ"
        ],
        "trade_date": "2026-12-17",
-       "system": 112.61,
-       "epad": -63.59
+       "system": 115.48,
+       "epad": -64.42
       }
      },
      "last_year": 92.653,
@@ -266,10 +266,10 @@
        "p90": 75.009
       },
       "lt_fundamental": {
-       "p50": 81.412
+       "p50": 81.247
       },
       "lt_market": {
-       "p50": 49.02,
+       "p50": 51.06,
        "tenor": "quarter",
        "delivery": "Q1 2027",
        "contracts": [
@@ -277,8 +277,8 @@
         "SUBQ"
        ],
        "trade_date": "2026-12-17",
-       "system": 112.61,
-       "epad": -63.59
+       "system": 115.48,
+       "epad": -64.42
       }
      },
      "last_year": 19.623,
@@ -292,9 +292,9 @@
    ],
    "drivers_sv": [
     "De senaste 30 dagarna kostade elen i SE2 i snitt 62,8 EUR/MWh, mot 44,0 det senaste året.",
-    "Terminsmarknaden prissätter januari 2027 till 54,1 EUR/MWh, 2,3 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
+    "Terminsmarknaden prissätter januari 2027 till 54,6 EUR/MWh, 1,7 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
     "Vattenmagasinen i hela Sverige ligger 2 % under det normala för årstiden. Mindre vatten brukar betyda högre pris framåt, eftersom vattenkraften då sparas.",
-    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 598 MW de senaste 30 dagarna.",
+    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 548 MW de senaste 30 dagarna.",
     "Gas (TTF) kostar 67,0 EUR/MWh och en utsläppsrätt 77,7 EUR/ton. Ett gaskraftverk behöver då ungefär 163 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
     "Säsongsprognosen för vädret i SE2, jämfört med det normala: januari +0,4 °C och +7 mm nederbörd; februari +0,1 °C och +4 mm nederbörd; mars -0,1 °C och +2 mm nederbörd. Den visas som bakgrund och ingår inte i modellen."
    ],
@@ -325,10 +325,10 @@
        "p90": 178.756
       },
       "lt_fundamental": {
-       "p50": 138.734
+       "p50": 138.701
       },
       "lt_market": {
-       "p50": 118.43,
+       "p50": 119.5,
        "tenor": "month",
        "delivery": "Jan 2027",
        "contracts": [
@@ -336,8 +336,8 @@
         "STBM"
        ],
        "trade_date": "2026-12-17",
-       "system": 126.08,
-       "epad": -7.65
+       "system": 128.0,
+       "epad": -8.5
       }
      },
      "last_year": 101.471,
@@ -362,10 +362,10 @@
        "p90": 178.979
       },
       "lt_fundamental": {
-       "p50": 129.238
+       "p50": 129.204
       },
       "lt_market": {
-       "p50": 103.96,
+       "p50": 106.48,
        "tenor": "quarter",
        "delivery": "Q1 2027",
        "contracts": [
@@ -373,8 +373,8 @@
         "STBQ"
        ],
        "trade_date": "2026-12-17",
-       "system": 112.61,
-       "epad": -8.65
+       "system": 115.48,
+       "epad": -9.0
       }
      },
      "last_year": 103.721,
@@ -399,10 +399,10 @@
        "p90": 179.996
       },
       "lt_fundamental": {
-       "p50": 124.729
+       "p50": 124.695
       },
       "lt_market": {
-       "p50": 103.96,
+       "p50": 106.48,
        "tenor": "quarter",
        "delivery": "Q1 2027",
        "contracts": [
@@ -410,8 +410,8 @@
         "STBQ"
        ],
        "trade_date": "2026-12-17",
-       "system": 112.61,
-       "epad": -8.65
+       "system": 115.48,
+       "epad": -9.0
       }
      },
      "last_year": 54.494,
@@ -425,9 +425,9 @@
    ],
    "drivers_sv": [
     "De senaste 30 dagarna kostade elen i SE3 i snitt 165,7 EUR/MWh, mot 81,3 det senaste året.",
-    "Terminsmarknaden prissätter januari 2027 till 118,4 EUR/MWh, 25,0 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
+    "Terminsmarknaden prissätter januari 2027 till 119,5 EUR/MWh, 23,9 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
     "Vattenmagasinen i hela Sverige ligger 2 % under det normala för årstiden. Mindre vatten brukar betyda högre pris framåt, eftersom vattenkraften då sparas.",
-    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 598 MW de senaste 30 dagarna.",
+    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 548 MW de senaste 30 dagarna.",
     "Gas (TTF) kostar 67,0 EUR/MWh och en utsläppsrätt 77,7 EUR/ton. Ett gaskraftverk behöver då ungefär 163 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
     "Säsongsprognosen för vädret i SE3, jämfört med det normala: januari +0,4 °C och +6 mm nederbörd; februari -0,2 °C och +5 mm nederbörd; mars -0,1 °C och +5 mm nederbörd. Den visas som bakgrund och ingår inte i modellen."
    ],
@@ -458,10 +458,10 @@
        "p90": 234.623
       },
       "lt_fundamental": {
-       "p50": 134.834
+       "p50": 135.005
       },
       "lt_market": {
-       "p50": 139.81,
+       "p50": 144.13,
        "tenor": "month",
        "delivery": "Jan 2027",
        "contracts": [
@@ -469,8 +469,8 @@
         "MABM"
        ],
        "trade_date": "2026-12-17",
-       "system": 126.08,
-       "epad": 13.73
+       "system": 128.0,
+       "epad": 16.13
       }
      },
      "last_year": 105.707,
@@ -495,10 +495,10 @@
        "p90": 225.927
       },
       "lt_fundamental": {
-       "p50": 127.593
+       "p50": 127.763
       },
       "lt_market": {
-       "p50": 127.38,
+       "p50": 131.33,
        "tenor": "quarter",
        "delivery": "Q1 2027",
        "contracts": [
@@ -506,8 +506,8 @@
         "MABQ"
        ],
        "trade_date": "2026-12-17",
-       "system": 112.61,
-       "epad": 14.77
+       "system": 115.48,
+       "epad": 15.85
       }
      },
      "last_year": 106.587,
@@ -532,10 +532,10 @@
        "p90": 228.011
       },
       "lt_fundamental": {
-       "p50": 123.512
+       "p50": 123.683
       },
       "lt_market": {
-       "p50": 127.38,
+       "p50": 131.33,
        "tenor": "quarter",
        "delivery": "Q1 2027",
        "contracts": [
@@ -543,8 +543,8 @@
         "MABQ"
        ],
        "trade_date": "2026-12-17",
-       "system": 112.61,
-       "epad": 14.77
+       "system": 115.48,
+       "epad": 15.85
       }
      },
      "last_year": 78.569,
@@ -558,9 +558,9 @@
    ],
    "drivers_sv": [
     "De senaste 30 dagarna kostade elen i SE4 i snitt 222,4 EUR/MWh, mot 109,1 det senaste året.",
-    "Terminsmarknaden prissätter januari 2027 till 139,8 EUR/MWh, 49,3 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
+    "Terminsmarknaden prissätter januari 2027 till 144,1 EUR/MWh, 44,9 under vår prognos. Terminspriset väger in allt marknaden känner till, också de planerade kärnkraftsstoppen nedan; vår modell utgår i huvudsak från prisnivån hittills.",
     "Vattenmagasinen i hela Sverige ligger 2 % under det normala för årstiden. Mindre vatten brukar betyda högre pris framåt, eftersom vattenkraften då sparas.",
-    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 598 MW de senaste 30 dagarna.",
+    "Planerade kärnkraftsstopp tar i snitt bort 0 MW i januari, 0 MW i februari och 0 MW i mars, mot 3 548 MW de senaste 30 dagarna.",
     "Gas (TTF) kostar 67,0 EUR/MWh och en utsläppsrätt 77,7 EUR/ton. Ett gaskraftverk behöver då ungefär 163 EUR/MWh för att gå runt — den nivå SE3 och SE4 dras mot när ledningarna söderut är öppna.",
     "Säsongsprognosen för vädret i SE4, jämfört med det normala: januari +0,5 °C och +9 mm nederbörd; februari +0,1 °C och +5 mm nederbörd; mars +0,3 °C och +10 mm nederbörd. Den visas som bakgrund och ingår inte i modellen."
    ],
