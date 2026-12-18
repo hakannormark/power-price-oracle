@@ -1,7 +1,7 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T06:33:40+01:00",
- "run_id": "20261218T0533Z",
+ "generated_at": "2026-12-18T10:18:10+01:00",
+ "run_id": "20261218T0918Z",
  "degraded": false,
  "demo": false,
  "fx": {
@@ -9,17 +9,29 @@
   "rate": 11.3355,
   "date": "2026-12-17",
   "source": "ECB",
-  "fetched_at": "2026-12-18T06:36:30+01:00",
+  "fetched_at": "2026-12-18T10:25:29+01:00",
   "stale": false
  },
  "sources": {
   "entsoe_prices": {
-   "ok": true,
-   "rows": 384
+   "ok": false,
+   "rows": 0,
+   "error": "SE1: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A44P&out_Domain=10Y1001A1001A44P&periodStart=202612142300&periodEnd=202612192300&secu; SE2: HTTPSConnectionPool(host='web-api.tp.entsoe.eu', port=443): Read timed out. (read timeout=45); SE3: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A46L&out_Domain=10Y1001A1001A46L&periodStart=202612142300&periodEnd=202612192300&secu; SE4: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A47J&out_Domain=10Y1001A1001A47J&periodStart=202612142300&periodEnd=202612192300&secu"
   },
   "entsoe_quarters": {
+   "ok": false,
+   "rows": 0,
+   "error": "SE1: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A44P&out_Domain=10Y1001A1001A44P&periodStart=202612142300&periodEnd=202612192300&secu; SE2: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A45N&out_Domain=10Y1001A1001A45N&periodStart=202612142300&periodEnd=202612192300&secu; SE3: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A46L&out_Domain=10Y1001A1001A46L&periodStart=202612142300&periodEnd=202612192300&secu; SE4: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A47J&out_Domain=10Y1001A1001A47J&periodStart=202612142300&periodEnd=202612192300&secu"
+  },
+  "elpriset_prices": {
    "ok": true,
-   "rows": 1536
+   "rows": 384,
+   "via": "elpriset"
+  },
+  "elpriset_quarters": {
+   "ok": true,
+   "rows": 1536,
+   "via": "elpriset"
   },
   "open_meteo": {
    "ok": true,
@@ -28,7 +40,9 @@
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "rows": 288
+   "rows": 96,
+   "error": "SE1 load: HTTPError; SE1 generation: HTTPError; SE2 load: HTTPError; SE2 generation: HTTPError; SE3 load: HTTPError; SE3 generation: HTTPError",
+   "cache_filled": 549
   },
   "svk_text": {
    "ok": true,
@@ -41,12 +55,12 @@
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 1260
+   "messages": 1278
   },
   "fuels": {
    "ok": true,
-   "rows": 129,
-   "added": 0
+   "rows": 130,
+   "added": 1
   },
   "euronext_futures": {
    "ok": true,
@@ -59,7 +73,7 @@
   "longterm": {
    "ok": true,
    "default": "lt_damped",
-   "logged": 48
+   "logged": 0
   },
   "bess": {
    "ok": true,
@@ -69,5 +83,5 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-18T09:15:00Z"
+ "next_expected_update_utc": "2026-12-18T12:30:00Z"
 }
