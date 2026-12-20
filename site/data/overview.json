@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T18:03:46+01:00",
- "run_id": "20261220T1703Z",
+ "generated_at": "2026-12-20T18:18:25+01:00",
+ "run_id": "20261220T1718Z",
  "degraded": false,
  "demo": false,
  "unit": "EUR/MWh",
@@ -12,7 +12,7 @@
   "rate": 11.283,
   "date": "2026-12-18",
   "source": "ECB",
-  "fetched_at": "2026-12-20T18:14:00+01:00",
+  "fetched_at": "2026-12-20T18:32:30+01:00",
   "stale": false
  },
  "title_sv": "Spotprognos",
@@ -1939,12 +1939,13 @@
  "sources": {
   "entsoe_prices": {
    "ok": true,
-   "rows": 480
+   "rows": 120,
+   "error": "SE2: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A45N&out_Domain=10Y1001A1001A45N&periodStart=202612162300&periodEnd=202612212300&secu; SE3: HTTPSConnectionPool(host='web-api.tp.entsoe.eu', port=443): Read timed out. (read timeout=45); SE4: HTTPSConnectionPool(host='web-api.tp.entsoe.eu', port=443): Read timed out. (read timeout=45)"
   },
   "entsoe_quarters": {
    "ok": true,
-   "rows": 1440,
-   "error": "SE3: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A46L&out_Domain=10Y1001A1001A46L&periodStart=202612162300&periodEnd=202612212300&secu"
+   "rows": 960,
+   "error": "SE1: HTTPSConnectionPool(host='web-api.tp.entsoe.eu', port=443): Read timed out. (read timeout=45); SE4: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A47J&out_Domain=10Y1001A1001A47J&periodStart=202612162300&periodEnd=202612212300&secu"
   },
   "open_meteo": {
    "ok": true,
@@ -1953,9 +1954,9 @@
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "rows": 288,
-   "error": "SE1 generation: HTTPError; SE4 load: HTTPError; SE4 generation: HTTPError",
-   "cache_filled": 289
+   "rows": 192,
+   "error": "SE1 load: HTTPError; SE1 generation: HTTPError; SE2 generation: HTTPError; SE4 load: HTTPError; SE4 generation: HTTPError",
+   "cache_filled": 472
   },
   "svk_text": {
    "ok": true,
