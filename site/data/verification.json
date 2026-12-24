@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:29:34+01:00",
+ "generated_at": "2026-12-24T13:43:10+01:00",
  "passed": 9,
  "total": 9,
  "checks": [
@@ -8,7 +8,7 @@
    "title": "Prishistoriken är komplett",
    "method": "Varje timme sedan 2015 finns en gång per elområde.",
    "ok": true,
-   "detail": "420 088 timpriser sedan 2015-01-01; saknade timmar: 0, dubbletter: 0."
+   "detail": "420 184 timpriser sedan 2015-01-01; saknade timmar: 0, dubbletter: 0."
   },
   {
    "id": "price_source",
@@ -22,7 +22,7 @@
    "title": "Sidorna visar de lagrade priserna",
    "method": "Priser på elområdessidorna jämförs med lagret, och öre/kWh med EUR/MWh gånger ECB-kursen.",
    "ok": true,
-   "detail": "248 visade timpriser jämförda med lagrade priser och växelkursen; 0 avviker."
+   "detail": "428 visade timpriser jämförda med lagrade priser och växelkursen; 0 avviker."
   },
   {
    "id": "forecast_bands",
@@ -36,7 +36,7 @@
    "title": "Träffsäkerheten är rätt räknad",
    "method": "Standardmodellens medelfel räknas om direkt ur prognosloggen och utfallen, utan poängsättningskoden.",
    "ok": true,
-   "detail": "Standardmodellens medelfel (lightgbm_v2) omräknat ur prognosloggen och utfallen, per horisont i EUR/MWh: 0-24h: 29.78, 24-48h: 36.36, 48-72h: 42.83, 72-96h: 45.44, 96-120h: 45.95, 120-144h: 48.00, 144-168h: 50.00. Största skillnad mot träffsäkerhetssidan: 0.000."
+   "detail": "Standardmodellens medelfel (lightgbm_v2) omräknat ur prognosloggen och utfallen, per horisont i EUR/MWh: 0-24h: 29.62, 24-48h: 36.19, 48-72h: 42.57, 72-96h: 45.12, 96-120h: 45.71, 120-144h: 47.73, 144-168h: 49.81. Största skillnad mot träffsäkerhetssidan: 0.000."
   },
   {
    "id": "battery_optimiser",
