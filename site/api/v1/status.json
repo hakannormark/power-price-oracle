@@ -1,7 +1,7 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T06:33:50+01:00",
- "run_id": "20261224T0533Z",
+ "generated_at": "2026-12-24T10:18:27+01:00",
+ "run_id": "20261224T0918Z",
  "degraded": false,
  "demo": false,
  "fx": {
@@ -9,17 +9,19 @@
   "rate": 11.2235,
   "date": "2026-12-23",
   "source": "ECB",
-  "fetched_at": "2026-12-24T06:38:58+01:00",
+  "fetched_at": "2026-12-24T10:27:17+01:00",
   "stale": false
  },
  "sources": {
   "entsoe_prices": {
    "ok": true,
-   "rows": 384
+   "rows": 288,
+   "error": "SE2: HTTPSConnectionPool(host='web-api.tp.entsoe.eu', port=443): Read timed out. (read timeout=45)"
   },
   "entsoe_quarters": {
    "ok": true,
-   "rows": 1536
+   "rows": 1152,
+   "error": "SE3: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A46L&out_Domain=10Y1001A1001A46L&periodStart=202612202300&periodEnd=202612252300&secu"
   },
   "open_meteo": {
    "ok": true,
@@ -28,7 +30,9 @@
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "rows": 288
+   "rows": 360,
+   "error": "SE2 generation: HTTPError; SE3 generation: HTTPError; SE4 load: HTTPError",
+   "cache_filled": 305
   },
   "svk_text": {
    "ok": true,
@@ -41,11 +45,11 @@
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 1111
+   "messages": 1114
   },
   "fuels": {
    "ok": true,
-   "rows": 128,
+   "rows": 127,
    "added": 0
   },
   "euronext_futures": {
@@ -59,7 +63,7 @@
   "longterm": {
    "ok": true,
    "default": "lt_damped",
-   "logged": 48
+   "logged": 0
   },
   "bess": {
    "ok": true,
@@ -69,5 +73,5 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-24T09:15:00Z"
+ "next_expected_update_utc": "2026-12-24T12:30:00Z"
 }
