@@ -1,7 +1,7 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T13:33:56+01:00",
- "run_id": "20261225T1233Z",
+ "generated_at": "2026-12-25T18:04:02+01:00",
+ "run_id": "20261225T1704Z",
  "degraded": false,
  "demo": false,
  "fx": {
@@ -9,13 +9,14 @@
   "rate": 11.238,
   "date": "2026-12-24",
   "source": "ECB",
-  "fetched_at": "2026-12-25T13:40:17+01:00",
+  "fetched_at": "2026-12-25T18:09:17+01:00",
   "stale": false
  },
  "sources": {
   "entsoe_prices": {
    "ok": true,
-   "rows": 480
+   "rows": 360,
+   "error": "SE1: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A44P&out_Domain=10Y1001A1001A44P&periodStart=202612212300&periodEnd=202612262300&secu"
   },
   "entsoe_quarters": {
    "ok": true,
@@ -41,7 +42,7 @@
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 1045
+   "messages": 1047
   },
   "fuels": {
    "ok": true,
@@ -69,5 +70,5 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-25T17:00:00Z"
+ "next_expected_update_utc": "2026-12-26T05:30:00Z"
 }
