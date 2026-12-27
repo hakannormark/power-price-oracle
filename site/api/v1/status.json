@@ -1,15 +1,15 @@
 {
- "ok": true,
- "generated_at": "2026-12-27T13:34:15+01:00",
- "run_id": "20261227T1234Z",
- "degraded": false,
+ "ok": false,
+ "generated_at": "2026-12-27T18:04:31+01:00",
+ "run_id": "20261227T1704Z",
+ "degraded": true,
  "demo": false,
  "fx": {
   "pair": "EUR/SEK",
   "rate": 11.238,
   "date": "2026-12-24",
   "source": "ECB",
-  "fetched_at": "2026-12-27T13:39:29+01:00",
+  "fetched_at": "2026-12-27T18:09:34+01:00",
   "stale": false
  },
  "sources": {
@@ -22,15 +22,12 @@
    "rows": 1920
   },
   "open_meteo": {
-   "ok": true,
-   "points": 9,
-   "rows": 3672
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=65.5848%2C62.3908%2C59.3293%2C55.605%2C57.7089%2C55.6761%2C53.5511%2C59.9139%2C58.97&longitude=22.1567%2C17"
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "rows": 360,
-   "error": "SE1 load: HTTPError",
-   "cache_filled": 82
+   "rows": 384
   },
   "svk_text": {
    "ok": true,
@@ -71,5 +68,5 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-27T17:00:00Z"
+ "next_expected_update_utc": "2026-12-28T05:30:00Z"
 }
