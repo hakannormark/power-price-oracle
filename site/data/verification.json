@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T13:42:36+01:00",
- "passed": 8,
+ "generated_at": "2026-12-28T14:48:08+01:00",
+ "passed": 9,
  "total": 9,
  "checks": [
   {
@@ -22,7 +22,7 @@
    "title": "Sidorna visar de lagrade priserna",
    "method": "Priser på elområdessidorna jämförs med lagret, och öre/kWh med EUR/MWh gånger ECB-kursen.",
    "ok": true,
-   "detail": "428 visade timpriser jämförda med lagrade priser och växelkursen; 0 avviker."
+   "detail": "424 visade timpriser jämförda med lagrade priser och växelkursen; 0 avviker."
   },
   {
    "id": "forecast_bands",
@@ -35,8 +35,8 @@
    "id": "accuracy",
    "title": "Träffsäkerheten är rätt räknad",
    "method": "Standardmodellens medelfel räknas om direkt ur prognosloggen och utfallen, utan poängsättningskoden.",
-   "ok": false,
-   "detail": "24-48h: 29572 poängsatta timmar här mot 29588 publicerade."
+   "ok": true,
+   "detail": "Standardmodellens medelfel (lightgbm_v2) omräknat ur prognosloggen och utfallen, per horisont i EUR/MWh: 0-24h: 29.49, 24-48h: 35.79, 48-72h: 42.40, 72-96h: 44.89, 96-120h: 45.24, 120-144h: 47.10, 144-168h: 49.21. Största skillnad mot träffsäkerhetssidan: 0.000."
   },
   {
    "id": "battery_optimiser",
