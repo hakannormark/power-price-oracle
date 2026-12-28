@@ -34,3 +34,32 @@ def test_linear_programme_agrees_with_a_case_solved_by_hand():
     net = np.zeros(2)
     bill = verify._lp_bill(net, np.array([1.0, 3.0]), np.array([1.0, 3.0]), 1.0, 1.0, 1.0, 0.0)
     assert bill == pytest.approx(-2.0)
+
+
+def test_accuracy_check_agrees_with_scoring_across_the_dst_change(monkeypatch):
+    """A window that starts in summer time and ends in winter time.
+
+    The check once read generated_at with its fixed +01:00 offset, started the
+    window an hour late and missed the first hour the scoring counted.
+    """
+    from datetime import timedelta
+
+    from src.evaluate.score import evaluate
+    from src.timeutil import horizon_hours, hour_range, iso, parse_iso
+
+    model = "lightgbm_v2"
+    now = parse_iso("2026-12-28T13:34:19+01:00")
+    issued = parse_iso("2026-09-28T10:16:27+02:00")
+    hours = hour_range(issued, issued + timedelta(days=7))
+    forecasts = [
+        {"issued_at": iso(issued), "model_id": model, "zone": "SE1", "ts": iso(h),
+         "horizon_h": horizon_hours(issued, h), "p10": 0.0, "p50": 10.0, "p90": 20.0}
+        for h in hours
+    ]
+    actuals = [{"zone": "SE1", "ts": iso(h), "price_eur_mwh": 12.0} for h in hours]
+    published = evaluate(forecasts, actuals, [model], now=now, default_id=model)
+    assert published["scored_from"] == "2026-09-29T14:00:00+02:00"
+
+    monkeypatch.setattr(verify, "_read", lambda name: published)
+    result = verify.check_accuracy(forecasts, actuals)
+    assert result["ok"], result["detail"]

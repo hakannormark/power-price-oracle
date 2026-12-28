@@ -165,13 +165,15 @@ def check_forecast_bands() -> dict:
 # --------------------------------------------------------------- accuracy
 def check_accuracy(forecasts: list[dict], actuals: list[dict], now: datetime | None = None) -> dict:
     """The mean error of the default model, recomputed from the logs without the scoring module."""
-    from .timeutil import auction_publication_time
+    from .timeutil import auction_publication_time, parse_iso
     from .models.registry import MODEL_DEFINED_SINCE
     from .schedule import slot_start
 
     published = _read("accuracy.json")
     model = published["default_model"]
-    now = datetime.fromisoformat(published["generated_at"])
+    # Stockholm time, not the fixed offset in the string: the window is counted in
+    # wall-clock days, so in winter it starts an hour earlier across the DST change.
+    now = parse_iso(published["generated_at"])
     cutoff = now - timedelta(days=EVAL_WINDOW_DAYS)
     since = MODEL_DEFINED_SINCE.get(model)
     since_dt = datetime.fromisoformat(since) if since else None
