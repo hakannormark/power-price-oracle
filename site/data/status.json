@@ -1,7 +1,7 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T18:14:28+01:00",
- "run_id": "20261227T1714Z",
+ "generated_at": "2026-12-28T06:33:53+01:00",
+ "run_id": "20261228T0533Z",
  "degraded": false,
  "demo": false,
  "fx": {
@@ -9,25 +9,26 @@
   "rate": 11.238,
   "date": "2026-12-24",
   "source": "ECB",
-  "fetched_at": "2026-12-27T18:19:22+01:00",
+  "fetched_at": "2026-12-28T06:39:08+01:00",
   "stale": false
  },
  "sources": {
   "entsoe_prices": {
    "ok": true,
-   "rows": 480
+   "rows": 384
   },
   "entsoe_quarters": {
    "ok": true,
-   "rows": 1920
+   "rows": 1536
   },
   "open_meteo": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=65.5848%2C62.3908%2C59.3293%2C55.605%2C57.7089%2C55.6761%2C53.5511%2C59.9139%2C58.97&longitude=22.1567%2C17"
+   "ok": true,
+   "points": 9,
+   "rows": 3672
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "rows": 384
+   "rows": 288
   },
   "svk_text": {
    "ok": true,
@@ -40,7 +41,7 @@
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 981
+   "messages": 962
   },
   "fuels": {
    "ok": true,
@@ -58,7 +59,7 @@
   "longterm": {
    "ok": true,
    "default": "lt_damped",
-   "logged": 0
+   "logged": 48
   },
   "bess": {
    "ok": true,
@@ -68,5 +69,5 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-28T05:30:00Z"
+ "next_expected_update_utc": "2026-12-28T09:15:00Z"
 }
