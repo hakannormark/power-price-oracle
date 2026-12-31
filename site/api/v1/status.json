@@ -1,7 +1,7 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T10:29:42+01:00",
- "run_id": "20261231T0929Z",
+ "generated_at": "2026-12-31T13:34:12+01:00",
+ "run_id": "20261231T1234Z",
  "degraded": false,
  "demo": false,
  "fx": {
@@ -9,18 +9,17 @@
   "rate": 11.2325,
   "date": "2026-12-30",
   "source": "ECB",
-  "fetched_at": "2026-12-31T10:34:42+01:00",
+  "fetched_at": "2026-12-31T13:38:28+01:00",
   "stale": false
  },
  "sources": {
   "entsoe_prices": {
    "ok": true,
-   "rows": 384
+   "rows": 480
   },
   "entsoe_quarters": {
    "ok": true,
-   "rows": 1152,
-   "error": "SE4: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A47J&out_Domain=10Y1001A1001A47J&periodStart=202612272300&periodEnd=202701012300&secu"
+   "rows": 1920
   },
   "open_meteo": {
    "ok": true,
@@ -29,9 +28,9 @@
   },
   "entsoe_fundamentals": {
    "ok": true,
-   "rows": 384,
-   "error": "SE1 generation: HTTPError",
-   "cache_filled": 122
+   "rows": 312,
+   "error": "SE1 load: HTTPError; SE2 load: HTTPError; SE3 load: HTTPError",
+   "cache_filled": 246
   },
   "svk_text": {
    "ok": true,
@@ -44,11 +43,11 @@
   },
   "nordpool_umm": {
    "ok": true,
-   "messages": 841
+   "messages": 843
   },
   "fuels": {
    "ok": true,
-   "rows": 127,
+   "rows": 129,
    "added": 1
   },
   "euronext_futures": {
@@ -72,5 +71,5 @@
    "ok": true
   }
  },
- "next_expected_update_utc": "2026-12-31T12:30:00Z"
+ "next_expected_update_utc": "2026-12-31T17:00:00Z"
 }
